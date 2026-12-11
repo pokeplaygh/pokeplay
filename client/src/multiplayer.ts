@@ -1,0 +1,774 @@
+import Phaser from "phaser";
+import { setX2State } from "./state";
+import { Client, Room, getStateCallbacks } from "@colyseus/sdk";
+import { tileToWorld } from "@pn/shared";
+import { loadManifest, buildAppearanceTexture, createWalkAnims, decodeAppearance, poseRestFrame, fishLineFrame, WALK_MOVE_MS } from "./paperdoll";
+import { Follower } from "./follower";
+import { Mount, mountDef, DEFAULT_SURF_MOUNT, makeSurfSprite, updateSurfSprite, riderPedals, riderStands, mountLift } from "./mount";
+import { FISH_ROD_OY } from "./fishing";
+import { player, setBlessings, setAltars, setBlessedBy, type ItemBox } from "./state";
+import { setSeason, type Season } from "./season";
+
+const MOVE_MS = WALK_MOVE_MS; // remote step tween locked to the same walk pace
+
+const RDELTA: Record<string, [number, number]> = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] };
+const behindTile = (t: { x: number; y: number }, dir: string) => {
+  const d = RDELTA[dir] ?? [0, 1];
+  return { x: t.x - d[0], y: t.y - d[1] };
+};
+
+/** Overhead nameplate colour: admins are RED (priority), Gold Members gold, else white. */
+function nameplateColor(p: { admin?: boolean; gm?: boolean; staff?: string }): string {
+  return p.admin ? "#ff4444" : p.staff === "globalmod" ? "#6fd6ff" : p.staff === "mod" ? "#45e85a" : p.gm ? "#ffd23f" : "#ffffff";
+}
+
+/** One entry in the global online roster (the Social panel's "Online" list). */
+export interface OnlinePlayer {
+  name: string;
+  gm: boolean;    // Gold Membership → gold name
+  admin: boolean; // staff/admin → green name, pinned to the top
+}
+
+interface Remote {
+  sprite: Phaser.GameObjects.Sprite;
+  label: Phaser.GameObjects.Text;
+  texKey: string;       // current texture key (default trainer, or remote_<id> once built)
+  appearance?: string;  // last appearance string we built a texture for
+  follower: Follower;   // this player's trailing lead Pokémon
+  lead?: number;        // last lead dex # we set on the follower
+  lastTile?: { x: number; y: number }; // remote's previous tile (for follower trailing)
+  mount: Mount;         // this player's active ride (under/over their sprite)
+  mountName?: string | null; // last mount name we applied
+  surfBase?: Phaser.GameObjects.Sprite; // default surf blob (when mountName is the surf sentinel)
+  direction: string;    // last reported facing (for mount animation)
+  moving: boolean;      // last reported moving state (for mount animation)
+  fishing?: boolean;    // last reported fishing state (holds the cast pose + rod)
+  rod?: Phaser.GameObjects.Sprite; // rod overlay, shown while this remote is fishing
+}
+
+/**
+ * Connects to the Colyseus world room and renders other players who are on the
+ * SAME map as us, as trainer sprites with name labels. Reuses the scene's
+ * directional walk/idle anims (created by WorldScene).
+ */
+export class Multiplayer {
+  private room?: Room;
+  private remotes = new Map<string, Remote>();
+  /** A click on another trainer (their sprite or name): who, and where on the page. */
+  onPlayerClick: ((name: string, x: number, y: number) => void) | null = null;
+  private solo = false; // an instanced map (the Battle Tower arena): never draw anyone else
+  private myMap = 1;
+  private _online = 0;
+  // Pending resolvers for a requestOnlineList() round-trip (the Social panel).
+  private onlineListResolvers: ((list: OnlinePlayer[]) => void)[] = [];
+  // Active Honey / Shiny Lure map boosts: map name -> expiry (epoch ms).
+  private boostHoney = new Map<string, number>();
+  private boostLure = new Map<string, number>();
+  private goldRush = new Map<string, number>();                         // map → until-ms
+  private swarms = new Map<string, { until: number; tiers: any }>();    // map → {until, swarm tiers}
+
+  /** Called whenever the visible remote set changes (for HUD refresh). */
+  onPlayersChanged?: () => void;
+
+  /** Called when the server force-disconnects us (the wallet signed in elsewhere). */
+  onKicked?: (info: { reason?: string }) => void;
+
+  /** Called on an UNEXPECTED disconnect (e.g. the server restarted on deploy) so
+   *  the client can reconnect + reload its saved state. Not fired for our own
+   *  deliberate kick (code 4000). */
+  onDisconnect?: (code: number) => void;
+
+  /** Called when a remote player steps onto a new tile (same map). WorldScene
+   *  uses it to play the tall-grass rustle at that tile — so the grass animation
+   *  is multiplayer-synced purely from position, exactly like the original. */
+  onRemoteStep?: (x: number, y: number) => void;
+
+  /** Called when another player mines a rock (or the server syncs already-mined rocks on
+   *  map entry), so WorldScene can show it depleted + replenishing. */
+  onRemoteRock?: (map: number, tx: number, ty: number, remainingSec: number, gold: boolean) => void;
+  onRemotePC?: (map: number, x: number, y: number, until: number) => void; // a Portable PC placed/synced
+  onChest?: (map: number, x: number, y: number, until: number) => void;    // a Treasure Chest appeared/synced
+  onChestGone?: (map: number, x: number, y: number) => void;               // someone opened it
+  onChestResult?: (r: { x: number; y: number; error?: string; gone?: boolean; reward?: { item: string; qty: number } }) => void;
+
+  constructor(
+    private scene: Phaser.Scene,
+    private charKey: string,
+    private endpoint = Multiplayer.defaultEndpoint(),
+  ) {}
+
+  /**
+   * Where to reach the Colyseus server. In production the client is served over
+   * HTTPS (e.g. play.pokeplay.fun) and the websocket is reverse-proxied on
+   * the SAME origin by Caddy, so we connect to `wss://<host>` (no CORS, no
+   * separate port). In local dev we hit the dev server on :2567.
+   */
+  static defaultEndpoint(): string {
+    if (location.protocol === "https:") return `wss://${location.host}`;
+    return `ws://${location.hostname}:2567`;
+  }
+
+  async connect(
+    name: string,
+    map: number,
+    x: number,
+    y: number,
+    extra: { spectate?: boolean; token?: string; appearance?: string; lead?: number } = {},
+  ): Promise<Room> {
+    this.myMap = map;
+    const client = new Client(this.endpoint);
+    this.room = await client.joinOrCreate("world", { name, map, x, y, ...extra });
+    // Colyseus 0.17+ retries a dropped socket on its own, but the server never holds a seat for that
+    // (no allowReconnection), and our own reconnect reloads the saved state. Keep ours: one path.
+    this.room.reconnection.enabled = false;
+    const me = this.room.sessionId;
+    const $ = getStateCallbacks(this.room);
+
+    $(this.room.state).players.onAdd((player: any, id: string) => {
+      if (id === me) return;
+      $(player).onChange(() => this.syncRemote(id, player));
+      this.syncRemote(id, player);
+    });
+    $(this.room.state).players.onRemove((_p: any, id: string) => this.dropRemote(id));
+
+    // Global online total (all maps), pushed by the server whenever it changes.
+    this.room.onMessage("online", (n: number) => {
+      this._online = n;
+      this.onPlayersChanged?.();
+    });
+
+    // Reply to a requestOnlineList(): the full cross-instance roster for the Social panel.
+    this.room.onMessage("online:list", (list: OnlinePlayer[]) => {
+      const rs = this.onlineListResolvers;
+      this.onlineListResolvers = [];
+      rs.forEach((r) => r(Array.isArray(list) ? list : []));
+    });
+
+    // Authoritative balance push (server-owned money: gym income, admin, buys).
+    this.room.onMessage("econ", (m: any) => {
+      // Money AND Philanthropist Points are server-owned; the server pushes the authoritative
+      // balances here, and this is the only place either of them changes.
+      if (typeof m?.pp === "number") player.pp = Math.max(0, m.pp | 0);
+      if (typeof m?.ppEarned === "number") player.ppEarned = Math.max(0, m.ppEarned | 0);
+      if (Array.isArray(m?.deeds)) player.deeds = m.deeds;
+      if (typeof m?.credits === "number") player.credits = Math.max(0, Math.floor(m.credits));
+      this.econCb?.(m);
+      if (this.pendingBuy) { const r = this.pendingBuy; this.pendingBuy = null; r(m); }
+    });
+    this.room.onMessage("rock:result", (m: any) => {
+      if (this.pendingRockBreak) { const r = this.pendingRockBreak; this.pendingRockBreak = null; r(m); }
+    });
+    this.room.onMessage("gift:result", (m: any) => {
+      if (this.pendingGift) { const r = this.pendingGift; this.pendingGift = null; r(m); }
+    });
+    this.room.onMessage("fish:xp", (m: any) => {
+      if (typeof m?.fishingXp === "number") this.fishXpCb?.({ xp: Number(m.xp) || 0, fishingXp: m.fishingXp, perfect: !!m.perfect, elite: !!m.elite });
+    });
+    this.room.onMessage("mine:xp", (m: any) => {
+      if (typeof m?.miningXp === "number") this.mineXpCb?.({ xp: Number(m.xp) || 0, miningXp: m.miningXp });
+    });
+    this.room.onMessage("open:result", (m: any) => {
+      if (this.pendingOpen) { const r = this.pendingOpen; this.pendingOpen = null; r(m); }
+    });
+    this.room.onMessage("mon:result", (m: any) => {
+      if (this.pendingMon) { const r = this.pendingMon; this.pendingMon = null; r(m); }
+    });
+    this.room.onMessage("ach:result", (m: any) => {
+      if (this.pendingAch) { const r = this.pendingAch; this.pendingAch = null; r(m); }
+    });
+    this.room.onMessage("quest:result", (m: any) => {
+      if (this.pendingQuest) { const r = this.pendingQuest; this.pendingQuest = null; r(m); }
+    });
+    this.room.onMessage("shop:token:result", (m: any) => {
+      if (this.pendingTokenBuy) { const r = this.pendingTokenBuy; this.pendingTokenBuy = null; r(m); }
+    });
+    this.room.onMessage("buy:play:result", (m: any) => {
+      if (this.pendingPlayBuy) { const r = this.pendingPlayBuy; this.pendingPlayBuy = null; r(m); }
+    });
+
+    // Honey / Shiny Lure map boosts: a live update, or the full active set on join.
+    this.room.onMessage("boost", (m: { kind: string; map: string; until: number }) =>
+      (m.kind === "lure" ? this.boostLure : this.boostHoney).set(m.map, m.until));
+    this.room.onMessage("boost:sync", (m: { honey?: { map: string; until: number }[]; lure?: { map: string; until: number }[] }) => {
+      for (const b of m.honey ?? []) this.boostHoney.set(b.map, b.until);
+      for (const b of m.lure ?? []) this.boostLure.set(b.map, b.until);
+    });
+
+    // Gold Rush / Swarm global events: a live update, or the full active set on join.
+    this.room.onMessage("event", (m: { kind: string; map: string; until: number; tiers?: any }) => {
+      if (m.kind === "goldrush") { m.until > Date.now() ? this.goldRush.set(m.map, m.until) : this.goldRush.delete(m.map); }
+      else if (m.kind === "swarm") { m.until > Date.now() ? this.swarms.set(m.map, { until: m.until, tiers: m.tiers }) : this.swarms.delete(m.map); }
+    });
+    this.room.onMessage("event:sync", (m: { goldrush?: { map: string; until: number }[]; swarm?: { map: string; until: number; tiers: any }[] }) => {
+      for (const e of m.goldrush ?? []) this.goldRush.set(e.map, e.until);
+      for (const e of m.swarm ?? []) this.swarms.set(e.map, { until: e.until, tiers: e.tiers });
+    });
+
+    // The seasonal event (Easter / Summer / Halloween / Christmas): sent on join and again whenever
+    // an admin opens or closes one. The server is the ONLY source of truth — there is no calendar for
+    // the client to have an opinion of its own about (see season.ts).
+    this.room.onMessage("season", (m: { season?: Season | null; until?: number; forced?: boolean }) => setSeason(m));
+    this.room.onMessage("x2", (m: { shiny?: boolean; legend?: boolean }) => setX2State(m ?? {}));
+    // The World Boss (server worldboss.ts): sent on join, when one appears or falls, and every few
+    // seconds of its HP while it is being hit. `{ next }` = none out.
+    this.room.onMessage("wb", (m: any) => {
+      this.worldBoss = m && typeof m.species === "string"
+        ? { species: String(m.species), name: String(m.name ?? m.species), map: String(m.map ?? ""), hp: Number(m.hp) || 0, maxHp: Number(m.maxHp) || 1 }
+        : null;
+    });
+
+    // Global blessings (drop-rate + world-EXP): a live update or the full state on join.
+    const applyBlessing = (m: { drop?: number; world?: { until: number; stacks: number } }) => setBlessings(m);
+    this.room.onMessage("blessing", applyBlessing);
+    this.room.onMessage("blessing:sync", applyBlessing);
+    this.room.onMessage("blessing:by", (m: Record<string, string>) => setBlessedBy(m ?? {}));
+
+    // The Altars (server-owned): the three pots + whichever blessings are running.
+    this.room.onMessage("altar", (m: any) => setAltars(m));
+    this.room.send("altar:status"); // seed on join
+
+    // Mining rock state (shared across players on a map): one live mine, or the full set of
+    // already-mined rocks for a map when we enter it.
+    this.room.onMessage("rock", (m: { map: number; x: number; y: number; respawnSec: number; gold: boolean }) =>
+      this.onRemoteRock?.(m.map, m.x, m.y, m.respawnSec, m.gold));
+    this.room.onMessage("rock:sync", (m: { map: number; rocks: { x: number; y: number; remainingSec: number; gold: boolean }[] }) => {
+      for (const r of m.rocks ?? []) this.onRemoteRock?.(m.map, r.x, r.y, r.remainingSec, r.gold);
+    });
+
+    // Portable PCs (shared 1-hour heal/storage stations): one placed, or the full active set on entry.
+    this.room.onMessage("portablepc", (m: { map: number; x: number; y: number; until: number }) => this.onRemotePC?.(m.map, m.x, m.y, m.until));
+    this.room.onMessage("portablepc:sync", (m: { map: number; pcs: { x: number; y: number; until: number }[] }) => {
+      for (const pc of m.pcs ?? []) this.onRemotePC?.(m.map, pc.x, pc.y, pc.until);
+    });
+
+    // Treasure Chests: one appeared, the set on this map (on entry), one was opened, our own try.
+    this.room.onMessage("chest", (m: { map: number; x: number; y: number; until: number }) => this.onChest?.(m.map, m.x, m.y, m.until));
+    this.room.onMessage("chest:sync", (m: { map: number; chests: { x: number; y: number; until: number }[] }) => {
+      for (const c of m.chests ?? []) this.onChest?.(m.map, c.x, c.y, c.until);
+    });
+    this.room.onMessage("chest:gone", (m: { map: number; x: number; y: number }) => this.onChestGone?.(m.map, m.x, m.y));
+    this.room.onMessage("chest:result", (m: any) => this.onChestResult?.(m));
+
+    // The wallet just signed in elsewhere — this session is being closed.
+    this.room.onMessage("kicked", (info: any) => this.onKicked?.(info ?? {}));
+    // Unexpected close (server restart / network). 4000 = our own "signed in
+    // elsewhere" kick, handled via the message above — don't double-handle it.
+    this.room.onLeave((code: number) => { if (code !== 4000) this.onDisconnect?.(code); });
+    return this.room;
+  }
+
+  send(map: number, x: number, y: number, direction: string, moving: boolean) {
+    this.room?.send("move", { map, x, y, direction, moving });
+  }
+
+  /** Report caught species to the server for the global leaderboard. */
+  reportCaught(species: string[]) {
+    if (species?.length) this.room?.send("caught", { species });
+  }
+
+  // --- Honey / Shiny Lure map boosts ---
+  mapHasHoney(map: string): boolean { return (this.boostHoney.get(map) ?? 0) > Date.now(); }
+  mapHasLure(map: string): boolean { return (this.boostLure.get(map) ?? 0) > Date.now(); }
+  /** Spread Honey / Shiny Lure on a map (1 hr, all players). */
+  useBoost(kind: "honey" | "lure", map: string) { this.room?.send("boost:use", { kind, map }); }
+  /** Activate a global blessing (1 hr, all players): drop-rate 2× or world-EXP +5%/stack. */
+  useBlessing(kind: "drop" | "world", amount = 1) { this.room?.send("blessing:use", { kind, amount }); }
+  /** Tell the server we mined a rock (so other players on this map see it deplete). */
+  /** The swing timer started on this rock. */
+  beginRock(map: string, x: number, y: number) { this.room?.send("rock:begin", { map, x, y }); }
+  /** The swing timer finished: the server breaks it and resolves with what came of it. */
+  breakRock(map: string, x: number, y: number, rarity: string, pick: string): Promise<any> {
+    return new Promise((res) => {
+      this.pendingRockBreak = res;
+      this.room?.send("rock:break", { map, x, y, rarity, pick });
+      setTimeout(() => { if (this.pendingRockBreak === res) { this.pendingRockBreak = null; res({}); } }, 8000);
+    });
+  }
+  /** Ask the server which rocks on `map` are currently mined (called on map entry). */
+  wantRocks(map: number) { this.room?.send("rock:want", { map }); }
+
+  // --- Gold Rush / Swarm global events ---
+  /** Is a Gold Rush active on `map`? Matches an exact-map rush OR an area-keyed rush that
+   *  covers this sub-map (e.g. a "Mt Moon" rush covers "Mt Moon E1"). The trailing space
+   *  guards against "Route 1" matching "Route 10". Used by drops, money and mining alike. */
+  areaHasGoldRush(map: string): boolean {
+    const now = Date.now();
+    for (const [k, until] of this.goldRush) if (until > now && (map === k || map.startsWith(k + " "))) return true;
+    return false;
+  }
+  /** Alias for call sites (Aerodactylite drops) that phrase it as an exact-map check. */
+  mapHasGoldRush(map: string): boolean { return this.areaHasGoldRush(map); }
+  mapHasSwarm(map: string): boolean { return (this.swarms.get(map)?.until ?? 0) > Date.now(); }
+  /** Active swarm species tiers for a map (common..extremelyRare), or null if none. */
+  swarmTiers(map: string): any | null { const s = this.swarms.get(map); return s && s.until > Date.now() ? s.tiers : null; }
+  /** Admin: start a Gold Rush / Swarm on a map for N minutes (server verifies rank). */
+  startEvent(kind: "goldrush" | "swarm", map: string, minutes: number, tiers?: any) {
+    this.room?.send("event:start", { kind, map, minutes, tiers });
+  }
+  /** Admin: OPEN a seasonal event (or `null` to close it). `hours: 0` = it runs until an admin
+   *  closes it. The server verifies rank and owns the clock. */
+  /** An admin's /x2: turn the x2 Shiny or x2 Legendary event on or off. */
+  setX2(kind: "shiny" | "legend", on: boolean) { this.room?.send("x2:set", { kind, on }); }
+  setSeasonOverride(season: Season | null, hours: number) {
+    this.room?.send("season:set", { season, hours });
+  }
+  stopEvent(kind: "goldrush" | "swarm", map: string) { this.room?.send("event:stop", { kind, map }); }
+  /** The World Boss out now (HUD), or null. */
+  worldBoss: { species: string; name: string; map: string; hp: number; maxHp: number } | null = null;
+  /** /wbhp, /wbd and the Power Ticket: the server answers in the chat. */
+  wbStatus(what: "hp" | "damage" | "ticket") { this.room?.send("wb:status", { what }); }
+  /** Admin: bring a World Boss now (both optional), or take the one out away. */
+  wbSpawn(species?: string, map?: string, hp?: number) { this.room?.send("wb:spawn", { species, map, hp }); }
+  wbDespawn() { this.room?.send("wb:despawn", {}); }
+  /** Active events for a status/list command: [{ kind, map, minsLeft }]. */
+  activeEvents(): { kind: "goldrush" | "swarm"; map: string; minsLeft: number }[] {
+    const now = Date.now(), out: { kind: "goldrush" | "swarm"; map: string; minsLeft: number }[] = [];
+    for (const [map, until] of this.goldRush) if (until > now) out.push({ kind: "goldrush", map, minsLeft: Math.ceil((until - now) / 60000) });
+    for (const [map, s] of this.swarms) if (s.until > now) out.push({ kind: "swarm", map, minsLeft: Math.ceil((s.until - now) / 60000) });
+    return out;
+  }
+  /** Active boosts for /lures: [{ kind, map, minsLeft }]. */
+  activeBoosts(): { kind: "honey" | "lure"; map: string; minsLeft: number }[] {
+    const now = Date.now(), out: { kind: "honey" | "lure"; map: string; minsLeft: number }[] = [];
+    for (const [map, until] of this.boostHoney) if (until > now) out.push({ kind: "honey", map, minsLeft: Math.ceil((until - now) / 60000) });
+    for (const [map, until] of this.boostLure) if (until > now) out.push({ kind: "lure", map, minsLeft: Math.ceil((until - now) / 60000) });
+    return out;
+  }
+
+  // --- chat ---
+  sendChat(text: string, channel = "english") {
+    this.room?.send("chat", { text, channel });
+  }
+  /** Private message (`@username …` / /r). The server routes it and refuses if `to` is offline. */
+  sendDm(to: string, text: string) {
+    this.room?.send("chat:dm", { to, text });
+  }
+  onChat(cb: (m: { id?: string; name: string; text: string; color?: string; channel?: string; notice?: boolean; global?: boolean; dm?: string; segs?: { t: string; c?: string; b?: boolean }[][] }) => void) {
+    this.room?.onMessage("chat", cb);
+  }
+  /** Item/Pokemon gifts (admin commands + Item Bomb) delivered into our Item Box — adopt the authoritative box (+ notice). */
+  onItemBoxPush(cb: (m: { box: ItemBox; note?: string }) => void) {
+    this.room?.onMessage("itembox:push", cb);
+  }
+  /** Set off an Item Bomb — server gifts items to random online players. */
+  sendItemBomb(enhanced: boolean) { this.room?.send("item:bomb", { enhanced }); }
+  /** Place a Portable PC — server notifies everyone on this map + spawns the shared station. */
+  sendPortablePC() { this.room?.send("portable:pc", {}); }
+  wantChests(map: number) { this.room?.send("chest:want", { map }); }
+  openChest(x: number, y: number) { this.room?.send("chest:open", { x, y }); }
+  listChests() { this.room?.send("chest:list", {}); }
+  spawnChest(map: string) { this.room?.send("chest:spawn", { map }); }
+  /** Ask the server which Portable PCs are active on `map` (called on map entry). */
+  wantPortablePCs(map: number) { this.room?.send("portablepc:want", { map }); }
+  /** Our own session id (to tell our messages from others'). */
+  get sessionId(): string | undefined {
+    return this.room?.sessionId;
+  }
+  /** The on-map sprite for a remote player id (for chat bubbles). */
+  remoteSprite(id: string): Phaser.GameObjects.Sprite | undefined {
+    return this.remotes.get(id)?.sprite;
+  }
+  /** Server-assigned account rank ("admin" | "player"), sent on join. */
+  onRank(cb: (rank: string) => void) {
+    this.room?.onMessage("rank", cb);
+  }
+  /** Staff rank below admin: "mod" | "globalmod" | "" (sent on join and when an admin changes it). */
+  onStaff(cb: (staff: string) => void) {
+    this.room?.onMessage("staff", cb);
+  }
+  /** Gold Membership status + when it lapses (sent on join + when granted/revoked/redeemed). */
+  onGm(cb: (m: { active: boolean; until: number }) => void) {
+    this.room?.onMessage("gm", cb);
+  }
+  /** The server's clock, sent on join. The client keeps an offset and never trusts its own. */
+  onClock(cb: (serverEpoch: number) => void) {
+    this.room?.onMessage("clock", cb);
+  }
+  /** Admin: grant Gold Membership for `days` (0 = revoke). `target` = a username, or null for yourself. */
+  adminGm(target: string | null, days: number) { this.intent("admin:gm", { target: target ?? undefined, days }); }
+  /** Redeem a GM ticket → the server grants/extends membership by the ticket's days. */
+  redeemGm(item: string) { this.intent("gm:redeem", { item }); }
+
+  // --- persistence ---
+  save(blob: unknown) {
+    this.room?.send("save", blob);
+  }
+  requestLoad() {
+    this.room?.send("load:request");
+  }
+  onLoad(cb: (data: any) => void) {
+    this.room?.onMessage("load", cb);
+  }
+
+  // --- economy (server-authoritative money) ---
+  private econCb: ((m: any) => void) | null = null;
+  private pendingBuy: ((m: any) => void) | null = null;
+  private pendingTokenBuy: ((m: any) => void) | null = null;
+  private pendingRockBreak: ((m: any) => void) | null = null;
+  /** Register a handler for authoritative balance pushes (gym income / admin / buy). */
+  onEcon(cb: (m: { money: number; bought?: string; error?: string }) => void) { this.econCb = cb; }
+  /** Send a validated economy intent (server validates, applies, persists, pushes "econ"). */
+  intent(type: string, payload: Record<string, unknown> = {}) { this.room?.send("intent", { type, ...payload }); }
+  /** Buy a shop item — resolves with the server's authoritative result. */
+  buy(item: string): Promise<{ money: number; bought?: string; delivered?: string; error?: string }> {
+    return new Promise((res) => { this.pendingBuy = res; this.intent("buy", { item }); });
+  }
+  /** Buy from a token shop — the server validates, charges and builds what's delivered. */
+  buyToken(shop: string, item: string): Promise<any> {
+    return new Promise((res) => {
+      this.pendingTokenBuy = res;
+      this.intent("token-shop", { shop, item });
+      setTimeout(() => { if (this.pendingTokenBuy === res) { this.pendingTokenBuy = null; res({ error: "The shop isn't answering. Try again." }); } }, 8000);
+    });
+  }
+  private pendingGift: ((m: any) => void) | null = null;
+  /** Ask for an NPC's gift (by the NPC's customFunction, or Mom's Bike). The server decides whether
+   *  it is owed and puts it in the stored bag; it answers with the item, or why not. */
+  gift(gift: string): Promise<{ item?: string; error?: string }> {
+    return new Promise((res) => {
+      if (!this.room) return res({ error: "You're offline." });
+      this.pendingGift = res;
+      this.intent("gift", { gift });
+      setTimeout(() => { if (this.pendingGift === res) { this.pendingGift = null; res({ error: "No answer from the server. Try again." }); } }, 8000);
+    });
+  }
+  private fishXpCb: ((m: { xp: number; fishingXp: number; perfect: boolean; elite?: boolean }) => void) | null = null;
+  private mineXpCb: ((m: { xp: number; miningXp: number }) => void) | null = null;
+  /** An Elite came out of a rock: the server's extra Mining EXP for it. */
+  onMineXp(cb: (m: { xp: number; miningXp: number }) => void) { this.mineXpCb = cb; }
+  /** Fishing XP the server just paid for a hooked Pokémon: the gain, and its new total. */
+  onFishXp(cb: (m: { xp: number; fishingXp: number; perfect: boolean; elite?: boolean }) => void) { this.fishXpCb = cb; }
+  private pendingOpen: ((m: any) => void) | null = null;
+  /** Open a box, hatch an egg or redeem a voucher. The server takes it from the stored bag, rolls
+   *  and stores the result; it answers with what came out, or why not. */
+  openBox(item: string): Promise<any> {
+    return new Promise((res) => {
+      if (!this.room) return res({ error: "You're offline." });
+      if (this.pendingOpen) return res({ error: "Still opening the last one." });
+      this.pendingOpen = res;
+      this.intent("open", { item });
+      setTimeout(() => { if (this.pendingOpen === res) { this.pendingOpen = null; res({ error: "No answer from the server. Try again." }); } }, 8000);
+    });
+  }
+  private pendingMon: ((m: any) => void) | null = null;
+  /** Ask the server for a Pokémon it builds: "revive" a fossil ({ item: shard }) or pick the
+   *  "starter" ({ species }). It stores the Pokémon and answers with it, or with why not. */
+  askMon(type: "revive" | "starter" | "altering", payload: Record<string, unknown>): Promise<{ mon?: any; shiny?: boolean; toStorage?: boolean; until?: number; error?: string }> {
+    return new Promise((res) => {
+      if (!this.room) return res({ error: "You're offline." });
+      if (this.pendingMon) return res({ error: "One moment…" });
+      this.pendingMon = res;
+      this.intent(type, payload);
+      setTimeout(() => { if (this.pendingMon === res) { this.pendingMon = null; res({ error: "No answer from the server. Try again." }); } }, 8000);
+    });
+  }
+  private pendingAch: ((m: any) => void) | null = null;
+  /** Ask the server to pay any finished achievements. It works them out from the stored save, so
+   *  send the save first. Answers with the ids it just paid, its claimed list, and the rewards. */
+  achievements(): Promise<{ done?: number[]; claimed?: number[]; rewards?: { item: string; qty: number }[]; error?: string }> {
+    return new Promise((res) => {
+      if (!this.room) return res({ error: "You're offline." });
+      this.pendingAch = res;
+      this.intent("achievements");
+      setTimeout(() => { if (this.pendingAch === res) { this.pendingAch = null; res({ error: "No answer from the server. Try again." }); } }, 8000);
+    });
+  }
+  private pendingQuest: ((m: any) => void) | null = null;
+  /** Take a quest on, or hand a finished one in. The server keeps the count and pays the reward;
+   *  it answers with its quest record (and the reward, when it paid one) or an error. */
+  quest(action: "accept" | "complete", quest: number): Promise<{ quests?: Record<string, any>; reward?: { item: string; qty: number }[]; error?: string }> {
+    return new Promise((res) => {
+      if (!this.room) return res({ error: "You're offline." });
+      this.pendingQuest = res;
+      this.intent(`quest-${action}`, { quest });
+      setTimeout(() => { if (this.pendingQuest === res) { this.pendingQuest = null; res({ error: "No answer from the server. Try again." }); } }, 8000);
+    });
+  }
+  /** Sell gemstones to a Mining Vendor — resolves with the server's authoritative result. */
+  sell(item: string, qty = 1): Promise<{ money: number; sold?: string; qty?: number; error?: string }> {
+    return new Promise((res) => { this.pendingBuy = res; this.intent("sell", { item, qty }); });
+  }
+  /** Buy a region's Safari Zone pass — the SERVER validates money, charges, and sets
+   *  the (server-owned) 24h expiry; resolves with the authoritative result. */
+  buySafari(region: string): Promise<{ money: number; safari?: { region: string; until: number }; error?: string }> {
+    return new Promise((res) => { this.pendingBuy = res; this.intent("safari", { region }); });
+  }
+  /** Casino slot spin — gamble a ₽ bet (1k/10k/100k). The SERVER deducts the ₽ and
+   *  rolls the reels + coin payout; resolves with the authoritative money + result. */
+  spinSlots(bet: number): Promise<{ money?: number; slots?: { grid: string[][]; coinsWon: number; lines: string[]; bet: number }; error?: string }> {
+    return new Promise((res) => { this.pendingBuy = res; this.intent("slots", { amount: bet }); });
+  }
+  private pendingPlayBuy: ((m: any) => void) | null = null;
+  /** Submit a $PLAY Credit Shop purchase: the server validates the on-chain payment `sig`,
+   *  then delivers `item` to the Item Box. Resolves with the server's authoritative result. */
+  buyPlay(sig: string, item: string): Promise<{ ok?: boolean; delivered?: string; itemBox?: any; error?: string }> {
+    return new Promise((res) => { this.pendingPlayBuy = res; this.room?.send("buy:play", { sig, item }); });
+  }
+  /** Spend money on a server-validated service (move tutor, etc.). */
+  spend(amount: number) { this.intent("spend", { amount }); }
+  /** Admin: set money (the server re-checks admin rank by wallet). */
+  adminSetMoney(amount: number) { this.intent("admin:money", { amount }); }
+  /** Admin: ADD money to your own balance (server re-checks admin rank by wallet). */
+  adminGiveMoney(amount: number) { this.intent("admin:givemoney", { amount }); }
+  /** Admin: mint Philanthropist Points to yourself. The server re-checks the rank. */
+  adminGivePp(amount: number) { this.intent("admin:givepp", { amount }); }
+  /** Admin: give money / an item / a Pokemon to ANOTHER player (server validates admin). */
+  adminGiveMoneyTo(target: string, amount: number) { this.intent("admin:givemoneyto", { target, amount }); }
+  adminGiveItemTo(target: string, item: string, qty: number) { this.intent("admin:giveitemto", { target, item, qty }); }
+  adminGivePokemonTo(target: string, species: string, level: number, shiny: boolean) { this.intent("admin:givepokemonto", { target, species, level, shiny }); }
+  /** Admin: flag YOUR next casino spin to be a jackpot (server re-verifies admin rank). */
+  adminForceJackpot() { this.intent("admin:forcejackpot", {}); }
+  adminMod(action: string, name: string, minutes?: number) { this.intent("admin:mod", { action, name, minutes }); }
+
+  /** SHADOW (3f): mirror a party/bag/storage/itemBox mutation the client just made,
+   *  so the server can validate it on its parallel inventory copy. Fire-and-forget —
+   *  the client stays authoritative during the shadow phase. */
+  invIntent(intent: Record<string, unknown>) { this.room?.send("inv:intent", intent); }
+  /** An admin's /give, told to the server so its copy of the inventory has the gift too. */
+  adminGrant(g: { item?: string; qty?: number; mon?: unknown }) { this.room?.send("admin:grant", g); }
+  adminSetMon(mon: unknown) { this.room?.send("admin:setmon", { mon }); }
+  /** The server's inventory, to take in place of ours (see state.ts adoptInventory). */
+  onInvSync(cb: (m: any) => void) { this.room?.onMessage("inv:sync", cb); }
+
+  /** Instance the current map to us alone (the Battle Tower's arena). */
+  setSolo(on: boolean) {
+    if (this.solo === on) return;
+    this.solo = on;
+    if (on) for (const id of [...this.remotes.keys()]) this.dropRemote(id);
+  }
+
+  /** Switch our active map: drop everyone, then re-show those on the new map. */
+  setMap(map: number) {
+    this.myMap = map;
+    for (const id of [...this.remotes.keys()]) this.dropRemote(id);
+    if (!this.room) return;
+    const me = this.room.sessionId;
+    (this.room.state.players as any).forEach((player: any, id: string) => {
+      if (id !== me) this.syncRemote(id, player);
+    });
+  }
+
+  get count(): number {
+    return this.remotes.size;
+  }
+
+  /** Total players online across every map (server-reported), not just this one. */
+  get online(): number {
+    return this._online;
+  }
+
+  /** Ask the server for the full online roster (name + GM + admin) — used by the
+   *  Social panel's "Online" list. Resolves [] if there's no room or the server
+   *  (an older build) never replies within a short window. */
+  requestOnlineList(): Promise<OnlinePlayer[]> {
+    if (!this.room) return Promise.resolve([]);
+    return new Promise((res) => {
+      const resolve = (list: OnlinePlayer[]) => { clearTimeout(t); res(list); };
+      const t = setTimeout(() => {
+        this.onlineListResolvers = this.onlineListResolvers.filter((r) => r !== resolve);
+        res([]);
+      }, 4000);
+      this.onlineListResolvers.push(resolve);
+      this.room!.send("online:list", {});
+    });
+  }
+
+  /** The Colyseus room (for server-authoritative battles). */
+  get colyseusRoom(): Room | undefined {
+    return this.room;
+  }
+
+  /** Create/update/remove a remote sprite depending on whether it's on our map. */
+  private syncRemote(id: string, player: any) {
+    // A SOLO map is instanced: the Battle Tower's arena is your run and yours alone, so nobody
+    // else is ever drawn in it. (Everyone shares the one map number, so without this you would be
+    // fighting your floor while a stranger walked through the middle of it.)
+    if (this.solo || player.map !== this.myMap) {
+      this.dropRemote(id);
+      return;
+    }
+    const { x: tx, y: ty } = tileToWorld(player.x, player.y);
+    let r = this.remotes.get(id);
+    if (!r) {
+      const sprite = this.scene.add
+        .sprite(tx, ty, this.charKey, `${this.charKey}_0`)
+        .setOrigin(0.5, 0.925)
+        .setDepth(9);
+      const label = this.scene.add
+        .text(tx, ty - 34, player.name, {
+          fontSize: "10px",
+          color: nameplateColor(player),
+          stroke: "#000000",
+          strokeThickness: 3,
+        })
+        .setOrigin(0.5, 1)
+        .setDepth(20);
+      for (const obj of [sprite, label]) {
+        obj.setInteractive({ useHandCursor: true });
+        obj.on("pointerdown", (p: Phaser.Input.Pointer) => {
+          const ev = p.event as MouseEvent | undefined;
+          this.onPlayerClick?.(label.text, ev?.clientX ?? p.x, ev?.clientY ?? p.y);
+        });
+      }
+      r = { sprite, label, texKey: this.charKey, follower: new Follower(this.scene), mount: new Mount(this.scene), direction: player.direction, moving: false };
+      this.remotes.set(id, r);
+      this.onPlayersChanged?.();
+    }
+    // Keep the nameplate colour current (admin/GM status can change at runtime).
+    r.label.setColor(nameplateColor(player));
+    // Active mount (the ride they're showing) — set/replace when it changes. The
+    // default-surf sentinel renders the surf blob, not a mounts.json mount.
+    const mountName = player.mount || null;
+    if (mountName !== r.mountName) {
+      r.mountName = mountName;
+      const surfing = mountName === DEFAULT_SURF_MOUNT;
+      r.mount.setMount(surfing ? null : mountName);
+      if (surfing && !r.surfBase) r.surfBase = makeSurfSprite(this.scene).setDepth(8);
+      r.surfBase?.setVisible(surfing);
+    }
+    r.direction = player.direction;
+    r.moving = !!player.moving;
+    r.fishing = !!player.fishing;
+    // Custom look: build this player's texture once (or when it changes).
+    const appStr: string = player.appearance || "";
+    if (appStr && r.appearance !== appStr) {
+      r.appearance = appStr;
+      this.buildRemoteTexture(id, appStr);
+    }
+    // Follower (lead Pokémon): set/replace when it changes, placed behind them.
+    // `lead` is encoded as num + form*1000 + 100000(shiny).
+    const lead = (player.lead | 0) || 0;
+    const tile = { x: player.x, y: player.y };
+    if (lead !== r.lead) {
+      r.lead = lead;
+      const shiny = lead >= 100000;
+      const rest = lead % 100000;
+      const form = Math.floor(rest / 1000);
+      const num = rest % 1000;
+      r.follower.setLead(num || null, shiny, form, behindTile(tile, player.direction), tile.y);
+    }
+    if (player.moving) {
+      // Mounted remotes hold their bike/surf pose; on foot they walk.
+      this.applyRemotePose(r, player.direction, true);
+      this.scene.tweens.add({ targets: r.sprite, x: tx, y: ty, duration: MOVE_MS });
+      this.scene.tweens.add({ targets: r.label, x: tx, y: ty - 34, duration: MOVE_MS });
+      // Follower walks onto the tile this remote just left (one step behind).
+      if (r.lastTile && (r.lastTile.x !== tile.x || r.lastTile.y !== tile.y)) {
+        r.follower.stepTo(r.lastTile, MOVE_MS, tile.y);
+        this.onRemoteStep?.(tile.x, tile.y); // tall-grass rustle at the remote's new tile
+      }
+    } else {
+      r.sprite.setPosition(tx, ty);
+      r.label.setPosition(tx, ty - 34);
+      this.applyRemotePose(r, player.direction, false);
+      r.follower.rest();
+    }
+    r.lastTile = tile;
+  }
+
+  /** Animate a remote's sprite for its pose + facing — surf/bike while mounted
+   *  (held still at rest), walk/idle on foot. Mirrors the local player's logic. */
+  private applyRemotePose(r: Remote, dir: string, moving: boolean) {
+    // Fishing overrides every other pose: hold the line-in-water frame + show the
+    // rod overlay (mirrors the local player's fishing look).
+    if (r.fishing) {
+      r.sprite.anims.stop();
+      r.sprite.setFrame(`${r.texKey}_${fishLineFrame(dir)}`);
+      if (!r.rod) r.rod = this.scene.add.sprite(0, 0, "rod", 11).setOrigin(0.5, 1).setDepth(r.sprite.depth + 1);
+      r.rod.setFrame(fishLineFrame(dir)).setPosition(r.sprite.x, r.sprite.y + FISH_ROD_OY).setVisible(true);
+      return;
+    }
+    r.rod?.setVisible(false);
+    const m = r.mountName;
+    // Stand-pose mounts (Winter Cloud): rider stands still, faces dir, no anim.
+    if (riderStands(m)) {
+      r.sprite.anims.stop();
+      r.sprite.setFrame(`${r.texKey}_${poseRestFrame("idle", dir)}`);
+      return;
+    }
+    const pose = (m === DEFAULT_SURF_MOUNT || mountDef(m)?.surf) ? "surf" : (m ? "bike" : null);
+    if (pose) {
+      // Match the local rule: only surf (bob) or a true pedal vehicle cycles the
+      // rider; creature land mounts hold a static seated frame (mount animates).
+      const cycle = moving && (pose === "surf" || riderPedals(m));
+      if (cycle) r.sprite.play(`${pose}-${dir}-${r.texKey}`, true);
+      else { r.sprite.anims.stop(); r.sprite.setFrame(`${r.texKey}_${poseRestFrame(pose, dir)}`); }
+    } else {
+      r.sprite.play(`${moving ? "walk" : "idle"}-${dir}-${r.texKey}`, true);
+    }
+  }
+
+  /** Compose a remote player's appearance into its own texture + anims, then
+   *  swap their sprite onto it. Runs async; the default trainer shows meanwhile. */
+  private async buildRemoteTexture(id: string, appStr: string) {
+    const app = decodeAppearance(appStr);
+    if (!app) return;
+    const key = `remote_${id}`;
+    try {
+      await loadManifest();
+      await buildAppearanceTexture(this.scene, key, app);
+      createWalkAnims(this.scene, key);
+    } catch (e) {
+      console.warn("remote appearance failed", e);
+      return;
+    }
+    const r = this.remotes.get(id);
+    if (!r) return; // left while we were building
+    r.texKey = key;
+    const frame = r.sprite.anims.currentAnim?.key.startsWith("walk") ? 0 : 0;
+    r.sprite.setTexture(key, `${key}_${frame}`);
+  }
+
+  /** Tell the server our chosen look so others can render it. */
+  sendAppearance(appearance: string) {
+    this.room?.send("appearance", { a: appearance });
+  }
+
+  /** Tell the server our lead Pokémon (dex #) so others render our follower. */
+  sendLead(num: number) {
+    this.room?.send("lead", { n: num | 0 });
+  }
+
+  /** Tell the server which mount we're currently showing (terrain-resolved). */
+  sendMount(name: string | null) {
+    this.room?.send("mount", { m: name ?? "" });
+  }
+
+  /** Tell the server we're fishing (or stopped) so others render our cast rod. */
+  sendFishing(on: boolean) {
+    this.room?.send("fishing", { f: on });
+  }
+
+  /** Per-frame: keep each remote player's mount under/over their (tweened) sprite. */
+  update() {
+    for (const r of this.remotes.values()) {
+      // Mount.update lifts the mount off the tile; raise the remote RIDER by the same
+      // amount or he'd sit 12px below his own mount. (0 on foot / surfing.)
+      r.sprite.setOrigin(0.5, 0.925 + mountLift(r.mountName) / 80);
+      r.follower.setLift(mountLift(r.mountName)); // trailing Pokémon rides at the rider's height
+      r.mount.update(r.sprite.x, r.sprite.y, r.direction, r.moving, r.sprite.depth);
+      if (r.surfBase?.visible) updateSurfSprite(r.surfBase, r.sprite.x, r.sprite.y, r.direction, r.moving);
+      if (r.rod?.visible) r.rod.setPosition(r.sprite.x, r.sprite.y + FISH_ROD_OY);
+    }
+  }
+
+  private dropRemote(id: string) {
+    const r = this.remotes.get(id);
+    if (!r) return;
+    r.sprite.destroy();
+    r.label.destroy();
+    r.follower.destroy();
+    r.mount.destroy();
+    r.surfBase?.destroy();
+    r.rod?.destroy();
+    this.remotes.delete(id);
+    // Free the per-player texture + anims we built for them.
+    const key = `remote_${id}`;
+    for (const dir of ["down", "up", "left", "right"]) {
+      this.scene.anims.remove(`walk-${dir}-${key}`);
+      this.scene.anims.remove(`idle-${dir}-${key}`);
+    }
+    if (this.scene.textures.exists(key)) this.scene.textures.remove(key);
+    this.onPlayersChanged?.();
+  }
+}

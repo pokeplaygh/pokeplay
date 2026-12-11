@@ -1,0 +1,85 @@
+{
+  "number": 521,
+  "name": "Oreburgh Mine",
+  "width": 26,
+  "height": 10,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": false,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Sinnoh",
+  "battleBg": null,
+  "isIndoors": false,
+  "isCave": true,
+  "isUnderwater": false,
+  "darkLevel": 40,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 11,
+      "y": 0,
+      "targetMap": "Oreburgh City",
+      "tarX": 42,
+      "tarY": 51,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 0,
+      "targetMap": "Oreburgh City",
+      "tarX": 43,
+      "tarY": 51,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 0,
+      "targetMap": "Oreburgh City",
+      "tarX": 44,
+      "tarY": 51,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 0,
+      "targetMap": "Oreburgh City",
+      "tarX": 45,
+      "tarY": 51,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 9,
+      "targetMap": "Deep Oreburgh Mine",
+      "tarX": 11,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 9,
+      "targetMap": "Deep Oreburgh Mine",
+      "tarX": 12,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 9,
+      "targetMap": "Deep Oreburgh Mine",
+      "tarX": 13,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 9,
+      "targetMap": "Deep Oreburgh Mine",
+      "tarX": 14,
+      "tarY": 0,
+      "conditions": []
+    } ],
+  "npcs": [],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

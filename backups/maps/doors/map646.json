@@ -1,0 +1,1520 @@
+{
+  "number": 646,
+  "name": "Hearthome City Gym",
+  "width": 30,
+  "height": 32,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": false,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Sinnoh",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 14,
+      "y": 29,
+      "targetMap": "Hearthome City",
+      "tarX": 45,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 25,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 22,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 24,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 20,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 19,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 14,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 25,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 25,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 22,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 20,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 19,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 14,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 8,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 8,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 6,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 6,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 7,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 8,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 10,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 9,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 14,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 19,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 20,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 22,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 14,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 14,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 14,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 13,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 12,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 11,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 15,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 16,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 17,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 18,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 19,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 20,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 21,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 22,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 24,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 23,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 24,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 25,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 26,
+      "targetMap": "Hearthome City Gym",
+      "tarX": 14,
+      "tarY": 28,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 15,
+      "y": 3,
+      "direction": "down",
+      "npcType": "Fantina",
+      "isTrainer": true,
+      "name": "Fantina",
+      "dialogue": [ "Ohohoho!! Finally, you have arrived!", "Since I came to this country, always I try to learn new things.", "They hold Contests in this city? I say to myself, enfin, I will excel.", "That is why I dress this way. C'est une performance!" ],
+      "number": 0,
+      "isGymLeader": true,
+      "defeatDialogue": [ "..." ],
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

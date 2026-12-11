@@ -1,0 +1,23 @@
+{
+  "name": "@pn/client",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "mapmaker": "vite --open /mapmaker.html"
+  },
+  "dependencies": {
+    "@colyseus/sdk": "^0.18.10",
+    "@pn/shared": "*",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "buffer": "^6.0.3",
+    "phaser": "^3.87.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

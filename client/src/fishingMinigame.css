@@ -1,0 +1,62 @@
+/* Fishing minigame bar (original Bluebar/Hook assets). Fixed near the bottom of
+   the screen, centered, above the world but below modal panels. */
+.pn-fm {
+  position: fixed;
+  left: 50%;
+  bottom: 84px;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none; /* purely informational; input is global keydown */
+  user-select: none;
+}
+.pn-fm-bar {
+  position: relative;
+  width: min(360px, 74vw);
+  height: 22px;
+  background: url("/ui/fishing/Bluebar.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+  border-radius: 11px;
+}
+/* success / perfect zones — the original yellow + green sprites, stretched to the
+   computed widths so the zone size tracks the rod's hook chance. */
+.pn-fm-zone {
+  position: absolute;
+  top: 50%;
+  height: 70%;
+  transform: translateY(-50%);
+  background: url("/ui/fishing/SuccessfulArea.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+  border-radius: 6px;
+}
+.pn-fm-perfect {
+  position: absolute;
+  top: 50%;
+  height: 70%;
+  transform: translateY(-50%);
+  background: url("/ui/fishing/PerfectArea.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+  border-radius: 5px;
+}
+.pn-fm-cursor {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 150%;
+  transform: translate(-50%, -50%);
+  background: url("/ui/fishing/Hook.png") center / contain no-repeat;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+.pn-fm-hint {
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+.pn-fm-hint b { color: #ffe14a; }

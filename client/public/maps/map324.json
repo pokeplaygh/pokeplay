@@ -1,0 +1,116 @@
+{
+  "number": 324,
+  "name": "PVP Center",
+  "width": 45,
+  "height": 30,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": "grey",
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 22,
+      "y": 22,
+      "targetMap": "Vermilion City",
+      "tarX": 14,
+      "tarY": 38,
+      "conditions": []
+    } ],
+  "npcs": [{
+      "x": 22,
+      "y": 17,
+      "direction": "down",
+      "npcType": "Female 3",
+      "isTrainer": false,
+      "name": "Prize Exchanger",
+      "dialogue": [ "" ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 17,
+      "direction": "down",
+      "npcType": "Female 3",
+      "isTrainer": false,
+      "name": "PVP Assistant",
+      "dialogue": [ "" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 13,
+      "direction": "down",
+      "npcType": "Female 1",
+      "isTrainer": false,
+      "name": "Clause Expert",
+      "dialogue": [ "During Clan Wars and tournaments (except Anything Goes) certain clauses are applied.", "Clauses are rules that are enforced to limit unfair strategies.", "The following clauses are in effect: Banned Abilities, Banned Pokemon, Banned Moves, Species, Evasion, Sleep, Freeze, Baton Pass.", "The Banned Ability clause prevents the abilities Moody, Stance Change, Arena Trap, and Shadow Tag from working.", "The Banned Pokemon clause prevents Deoxys, Darkrai, Xerneas, Blaziken, Yveltal, and Greninja from participating.", "The Banned Moves Clause prevents OHKO and Thousand Arrows from working.", "The Species Clause prevents having two or more of the same pokemon on a team.", "The Evasion Clause prevents moves that boost evasion from being used.", "The Sleep Clause prevents more than one pokemon from being asleep at a time.", "The Freeze Clause prevents more than one pokemon from being frozen at a time.", "The Baton Pass Clause limits the number of pokemon using Baton Pass to 0.", "In the Little Cup Tournament certain pokemon and moves are banned.", "The following pokemon are banned in Little Cup: Drifloon, Gligar, Meditite, Misdreavus, Murkrow, Scyther, Sneasel, Swirlix, Tangela, and Yanma.", "The following moves are banned in Little Cup: Dragon Rage, Sonicboom, and Swagger." ],
+      "number": 2,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [ {
+      "x": 13,
+      "y": 15,
+      "conditions": []
+    }, {
+      "x": 31,
+      "y": 15,
+      "conditions": []
+    } ],
+  "messages": [],
+  "signs": [ {
+      "x": 19,
+      "y": 18,
+      "messages": [ "The Event Move Tutor has started a house share in Vermilion City with some like-minded friends. Maybe you can find them there." ],
+      "title": "Event Move Tutor",
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 18,
+      "messages": [ "Hello. You can exchange your PVP tokens for prizes here." ],
+      "title": "Prize Exchanger",
+      "customFunction": "npcPvPPrizeShop",
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 18,
+      "messages": [
+        "Welcome to the PVP Center.",
+        "Tournaments run every Weekday at 2:00AM UTC, 12:00PM (Noon) UTC, and 8:00PM UTC. Make sure to arrive early as late entries are NOT allowed!",
+        "On Mondays the Little Cup Tournament takes place. On Tuesdays the Self Caught (Over-Used) Tournament takes place. On Wednesdays the Ubers Tournament takes place.",
+        "On Thursdays the Over-Used Tournament takes place. On Fridays the Monotype Tournament takes place.",
+        "On Saturdays, it's the Under-Used Tournament, and finally on Sundays it's the Rarely-Used Tournament.",
+        "During the Little Cup Tournament, all pokemon are scaled down to level 5. All other tournaments scale up to level 100 for the duration of the battle.",
+        "The Monotype Tournament requires all pokemon on a team to share a type.",
+        "If you place first or second in any of the tournaments you'll receive a bonus prize, otherwise you'll receive the participatory PVP Token prize.",
+        "You can spend your PVP Tokens at the store next to me." ],
+      "title": "PVP Assistant",
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "collisionOverrides": [],
+  "casinos": []
+}

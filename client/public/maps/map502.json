@@ -1,0 +1,79 @@
+{
+  "number": 502,
+  "name": "Route 218 Information Booth",
+  "width": 18,
+  "height": 12,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Sinnoh",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 2,
+      "y": 7,
+      "targetMap": "Route 218",
+      "tarX": 45,
+      "tarY": 20,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 7,
+      "targetMap": "Jubilife City",
+      "tarX": 4,
+      "tarY": 16,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 2,
+      "y": 6,
+      "direction": "down",
+      "npcType": "Policeman",
+      "isTrainer": false,
+      "name": "Officer Stuart",
+      "dialogue": [ "Feel free to pass through." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": [ {
+          "type": 2,
+          "isNot": false,
+          "param1": "Relic Badge"
+        } ]
+    }, {
+      "x": 2,
+      "y": 7,
+      "direction": "right",
+      "npcType": "Policeman",
+      "isTrainer": false,
+      "name": "Officer Stuart",
+      "dialogue": [ "You need the Relic Badge to go to Canalave City." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": [ {
+          "type": 2,
+          "isNot": true,
+          "param1": "Relic Badge"
+        } ]
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

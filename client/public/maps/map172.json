@@ -1,0 +1,72 @@
+{
+  "number": 172,
+  "name": "Captain's Room",
+  "width": 10,
+  "height": 11,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 0, 0 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 1,
+      "y": 9,
+      "targetMap": "SS Anne F1-2",
+      "tarX": 20,
+      "tarY": 19,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 4,
+      "y": 4,
+      "direction": "up",
+      "npcType": "Captain",
+      "isTrainer": false,
+      "name": "Captain",
+      "dialogue": [ "Ooargh... I feel hideous...Urrp! Seasick...", "*You rub the captain’s back*", "Whew! Thank you! I’m feeling much better now.", "You want to see my hidden cut technique?", "I could show you my hidden cut technique if I weren’t so ill...", "I know! You can have this! This hidden machine!", "Teach cut to your pokemon and you can see it cut anytime!", "Using cut, you can chop down small trees.", "Why not try it with the trees around Vermilion City?" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "npcCaptain",
+      "conditions": [ {
+          "type": 4,
+          "isNot": true,
+          "param1": "HM01 - Cut"
+        } ]
+    }, {
+      "x": 4,
+      "y": 4,
+      "direction": "up",
+      "npcType": "Captain",
+      "isTrainer": false,
+      "name": "Captain",
+      "dialogue": [ "...Whew!", "Now that I’m not seasick anymore I guess it’s time.", "The SS Anne will set sail soon!", "Farewell, until our return to Vermilion City!" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": [ {
+          "type": 4,
+          "isNot": false,
+          "param1": "HM01 - Cut"
+        } ]
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

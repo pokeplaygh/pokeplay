@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="180x180" href="/favicon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokePlay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Baloo 2 is the brand face (the gate + loading screen ask for it). Without
+         it here they silently fell back to a system font. -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; overscroll-behavior: none; }
+      #game { width: 100vw; height: 100vh; }
+      #hud {
+        position: fixed; top: 8px; left: 8px; z-index: 10;
+        font: 12px/1.4 monospace; color: #fff; text-shadow: 0 1px 2px #000;
+        pointer-events: none;
+      }
+      #dialogue {
+        display: none;
+        position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+        width: min(640px, 90vw); z-index: 20;
+        background: rgba(20, 22, 34, 0.96); color: #fff;
+        border: 3px solid #6a78b0; border-radius: 10px;
+        padding: 14px 18px; font: 16px/1.45 system-ui, sans-serif;
+        box-shadow: 0 6px 24px rgba(0,0,0,.5);
+      }
+      #dialogue.open { display: block; }
+      #dlg-name { font-weight: 700; color: #ffd34e; margin-bottom: 4px; }
+      #dlg-hint { text-align: right; opacity: .6; font-size: 12px; margin-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <div id="hud"></div>
+    <div id="game"></div>
+    <div id="dialogue">
+      <div id="dlg-name"></div>
+      <div id="dlg-text"></div>
+      <div id="dlg-hint">▼ space</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

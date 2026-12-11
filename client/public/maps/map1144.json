@@ -1,0 +1,799 @@
+{
+  "number": 1144,
+  "name": "Undella Town",
+  "width": 89,
+  "height": 38,
+  "texCols": 2,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ],
+  "collision2": null,
+  "region": "Unova",
+  "battleBg": null,
+  "isIndoors": false,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 73,
+      "y": 5,
+      "targetMap": "Unova Route 13 Info Booth",
+      "tarX": 5,
+      "tarY": 15,
+      "conditions": []
+    }, {
+      "x": 74,
+      "y": 5,
+      "targetMap": "Unova Route 13 Info Booth",
+      "tarX": 5,
+      "tarY": 15,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 13,
+      "targetMap": "Reversal Mountain 1F",
+      "tarX": 126,
+      "tarY": 33,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 29,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 30,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 31,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 32,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 33,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 34,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 35,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 36,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 37,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 38,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 39,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 19,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 40,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 41,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 42,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 43,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 44,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 24,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 45,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 46,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 26,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 47,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 27,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 48,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 49,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 29,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 50,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 30,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 51,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 31,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 52,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 32,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 53,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 33,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 54,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 55,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 35,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 56,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 36,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 57,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 37,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 58,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 38,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 59,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 39,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 60,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 40,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 61,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 41,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 62,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 42,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 63,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 43,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 64,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 44,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 65,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 45,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 66,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 46,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 67,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 47,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 68,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 48,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 69,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 49,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 70,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 50,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 71,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 51,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 72,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 52,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 73,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 53,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 74,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 54,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 75,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 55,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 76,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 56,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 77,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 57,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 78,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 58,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 79,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 59,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 80,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 60,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 81,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 61,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 82,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 62,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 83,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 63,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 84,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 64,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 85,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 65,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 86,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 66,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 87,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 67,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 88,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 68,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 89,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 69,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 90,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 70,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 91,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 71,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 92,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 72,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 93,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 73,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 94,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 74,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 95,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 75,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 96,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 76,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 97,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 77,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 98,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 78,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 99,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 79,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 100,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 80,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 101,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 81,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 102,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 81,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 103,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 82,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 104,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 83,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 105,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 84,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 106,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 85,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 107,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 86,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 108,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 87,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 109,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 88,
+      "y": 37,
+      "targetMap": "Unova Route 14",
+      "tarX": 109,
+      "tarY": 1,
+      "conditions": []
+    }, {
+      "x": 88,
+      "y": 16,
+      "targetMap": "Undella Bay",
+      "tarX": 1,
+      "tarY": 37,
+      "conditions": []
+    }, {
+      "x": 88,
+      "y": 17,
+      "targetMap": "Undella Bay",
+      "tarX": 1,
+      "tarY": 38,
+      "conditions": []
+    }, {
+      "x": 88,
+      "y": 18,
+      "targetMap": "Undella Bay",
+      "tarX": 1,
+      "tarY": 39,
+      "conditions": []
+    }, {
+      "x": 88,
+      "y": 19,
+      "targetMap": "Undella Bay",
+      "tarX": 1,
+      "tarY": 40,
+      "conditions": []
+    }, {
+      "x": 88,
+      "y": 20,
+      "targetMap": "Undella Bay",
+      "tarX": 1,
+      "tarY": 41,
+      "conditions": []
+    }, {
+      "x": 81,
+      "y": 10,
+      "targetMap": "Undella Pokecenter",
+      "tarX": 10,
+      "tarY": 17,
+      "conditions": []
+    }, {
+      "x": 38,
+      "y": 10,
+      "targetMap": "Undella Library",
+      "tarX": 18,
+      "tarY": 17,
+      "conditions": []
+    }, {
+      "x": 53,
+      "y": 9,
+      "targetMap": "Marine Path Entrance",
+      "tarX": 8,
+      "tarY": 22,
+      "conditions": []
+    }, {
+      "x": 54,
+      "y": 9,
+      "targetMap": "Marine Path Entrance",
+      "tarX": 8,
+      "tarY": 22,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 68,
+      "y": 16,
+      "direction": "down",
+      "npcType": "Hoenn Male 2",
+      "isTrainer": false,
+      "name": "Joseph",
+      "dialogue": [ "I wish I could go to the beach but I have to go to work..." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 35,
+      "y": 11,
+      "direction": "up",
+      "npcType": "Hoenn Male 3",
+      "isTrainer": false,
+      "name": "Spencer",
+      "dialogue": [ "I want to go to the library but I have anxiety." ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 48,
+      "y": 20,
+      "direction": "down",
+      "npcType": "Swimmer Female OOW",
+      "isTrainer": false,
+      "name": "Sonia",
+      "dialogue": [ "Ah yes! Getting my tan on!" ],
+      "number": 2,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 59,
+      "y": 20,
+      "direction": "down",
+      "npcType": "Hoenn Female 7",
+      "isTrainer": false,
+      "name": "Sonia",
+      "dialogue": [ "My kids are having so much fun." ],
+      "number": 3,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 56,
+      "y": 24,
+      "direction": "left",
+      "npcType": "Hoenn Beach Child 1",
+      "isTrainer": false,
+      "name": "Karla",
+      "dialogue": [ "Yay!" ],
+      "number": 4,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 53,
+      "y": 24,
+      "direction": "right",
+      "npcType": "Hoenn Beach Child 2",
+      "isTrainer": false,
+      "name": "Billy",
+      "dialogue": [ "Sand!" ],
+      "number": 5,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 64,
+      "y": 11,
+      "direction": "down",
+      "npcType": "Old Man",
+      "isTrainer": false,
+      "name": "Gene",
+      "dialogue": [ "My Daughter and her kids are enjoying the beach." ],
+      "number": 7,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 80,
+      "y": 24,
+      "direction": "down",
+      "npcType": "Sailor 1",
+      "isTrainer": false,
+      "name": "Sailor (Ferry Service)",
+      "dialogue": [ "Hello there." ],
+      "number": 6,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "npcVermilionOlivine",
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

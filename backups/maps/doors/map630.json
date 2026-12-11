@@ -1,0 +1,86 @@
+{
+  "number": 630,
+  "name": "Route 212 Information Booth",
+  "width": 11,
+  "height": 18,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Sinnoh",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 5,
+      "y": 15,
+      "targetMap": "Route 212 A",
+      "tarX": 15,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 2,
+      "targetMap": "Hearthome City",
+      "tarX": 10,
+      "tarY": 43,
+      "conditions": [ {
+          "type": 2,
+          "isNot": false,
+          "param1": "Fen Badge"
+        } ]
+    } ],
+  "npcs": [ {
+      "x": 2,
+      "y": 9,
+      "direction": "right",
+      "npcType": "Policeman",
+      "isTrainer": false,
+      "name": "Officer Matt",
+      "dialogue": [ "..." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 2,
+      "direction": "down",
+      "npcType": "Policeman",
+      "isTrainer": false,
+      "name": "Guard",
+      "dialogue": [ "Sorry, but you need the Fen Badge to enter this area." ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": [ {
+          "type": 2,
+          "isNot": true,
+          "param1": "Fen Badge"
+        } ]
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [ {
+      "x": 3,
+      "y": 9,
+      "messages": [ "Relax here for a bit if you're tired." ],
+      "title": "Officer Matt",
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "collisionOverrides": [],
+  "casinos": []
+}

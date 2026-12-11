@@ -1,0 +1,86 @@
+{
+  "number": 581,
+  "name": "Route 209 Information Booth",
+  "width": 18,
+  "height": 12,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Sinnoh",
+  "battleBg": "grey",
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 15,
+      "y": 7,
+      "targetMap": "Route 209",
+      "tarX": 4,
+      "tarY": 39,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 7,
+      "targetMap": "Hearthome City",
+      "tarX": 55,
+      "tarY": 39,
+      "conditions": [ {
+          "type": 2,
+          "isNot": false,
+          "param1": "Fen Badge"
+        } ]
+    } ],
+  "npcs": [ {
+      "x": 8,
+      "y": 10,
+      "direction": "up",
+      "npcType": "Policeman",
+      "isTrainer": false,
+      "name": "Officer Richard",
+      "dialogue": [ "..." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 7,
+      "direction": "right",
+      "npcType": "Policeman",
+      "isTrainer": false,
+      "name": "Guard",
+      "dialogue": [ "Sorry, but you need the Fen Badge to enter this area." ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": [ {
+          "type": 2,
+          "isNot": true,
+          "param1": "Fen Badge"
+        } ]
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [ {
+      "x": 8,
+      "y": 9,
+      "messages": [ "Relax here for a bit if you're tired." ],
+      "title": "Officer Richard",
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "collisionOverrides": [],
+  "casinos": []
+}

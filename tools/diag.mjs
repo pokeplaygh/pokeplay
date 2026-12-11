@@ -1,0 +1,24 @@
+const WALLET="Diag3Wallet33333333333333333333333333333", NAME="Diag3";
+const tg=await fetch("http://localhost:9222/json").then(r=>r.json());
+const ws=new WebSocket(tg.find(x=>x.type==="page").webSocketDebuggerUrl);
+let id=0;const pend=new Map();const errs=[];
+const send=(m,p={})=>new Promise(r=>{const i=++id;pend.set(i,r);ws.send(JSON.stringify({id:i,method:m,params:p}));});
+ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&pend.has(m.id)){pend.get(m.id)(m.result);pend.delete(m.id);}
+  if(m.method==="Runtime.exceptionThrown")errs.push(m.params.exceptionDetails?.exception?.description||JSON.stringify(m.params.exceptionDetails?.text));};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const ev=x=>send("Runtime.evaluate",{expression:x,returnByValue:true}).then(r=>r.result.value);
+await new Promise(r=>ws.onopen=r);
+await send("Page.enable");await send("Runtime.enable");
+await send("Page.addScriptToEvaluateOnNewDocument",{source:`const pk={toString:()=>'${WALLET}'};window.phantom={solana:{isPhantom:true,publicKey:pk,connect:async()=>({publicKey:pk}),on:()=>{},off:()=>{},disconnect:async()=>{}}};`});
+await send("Page.navigate",{url:"http://localhost:5173/"});
+await sleep(4000);
+await ev(`(()=>{const i=document.querySelector('#pp-uname');if(i){i.value='${NAME}';document.querySelector('#pp-go')?.click();}})()`);
+await sleep(3000);
+console.log("go button text:", await ev(`document.querySelector('#pp-go')?.textContent ?? 'no-button'`));
+console.log("gate present:", await ev(`!!document.querySelector('#pp-gate')`));
+console.log("err msg in gate:", await ev(`document.querySelector('#pp-gate .err')?.textContent ?? 'n/a'`));
+await sleep(6000);
+console.log("chat input:", await ev(`!!document.querySelector('.pn-chat-input')`));
+console.log("PP_RANK:", await ev(`window.PP_RANK`), "PP_NAME:", await ev(`window.PP_NAME`));
+console.log("EXCEPTIONS:", errs.slice(0,5));
+process.exit(0);

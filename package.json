@@ -1,0 +1,21 @@
+{
+  "name": "poke-nexus-mmo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Browser Pokemon MMO (Phaser 3 + Colyseus) built on recovered Poke Nexus content",
+  "workspaces": [
+    "shared",
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "mapmaker": "npm run mapmaker -w client",
+    "build": "npm run build -w shared && npm run build -w client && npm run build -w server"
+  },
+  "dependencies": {
+    "@pkmn/dex": "^0.10.11",
+    "@pkmn/sim": "^0.10.11"
+  }
+}

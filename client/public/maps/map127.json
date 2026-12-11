@@ -1,0 +1,358 @@
+{
+  "number": 127,
+  "name": "Saffron City Gym",
+  "width": 31,
+  "height": 27,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": "grey",
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 15,
+      "y": 26,
+      "targetMap": "Saffron City",
+      "tarX": 54,
+      "tarY": 13,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 23,
+      "targetMap": "Saffron City Gym",
+      "tarX": 28,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 21,
+      "targetMap": "Saffron City Gym",
+      "tarX": 28,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 25,
+      "targetMap": "Saffron City Gym",
+      "tarX": 8,
+      "tarY": 21,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 21,
+      "targetMap": "Saffron City Gym",
+      "tarX": 28,
+      "tarY": 12,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 25,
+      "targetMap": "Saffron City Gym",
+      "tarX": 15,
+      "tarY": 23,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 21,
+      "targetMap": "Saffron City Gym",
+      "tarX": 28,
+      "tarY": 7,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 25,
+      "targetMap": "Saffron City Gym",
+      "tarX": 18,
+      "tarY": 7,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 21,
+      "targetMap": "Saffron City Gym",
+      "tarX": 22,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 25,
+      "targetMap": "Saffron City Gym",
+      "tarX": 8,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 12,
+      "targetMap": "Saffron City Gym",
+      "tarX": 28,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 16,
+      "targetMap": "Saffron City Gym",
+      "tarX": 8,
+      "tarY": 7,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 12,
+      "targetMap": "Saffron City Gym",
+      "tarX": 12,
+      "tarY": 7,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 16,
+      "targetMap": "Saffron City Gym",
+      "tarX": 8,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 12,
+      "targetMap": "Saffron City Gym",
+      "tarX": 22,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 16,
+      "targetMap": "Saffron City Gym",
+      "tarX": 12,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 12,
+      "targetMap": "Saffron City Gym",
+      "tarX": 28,
+      "tarY": 21,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 16,
+      "targetMap": "Saffron City Gym",
+      "tarX": 2,
+      "tarY": 12,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 3,
+      "targetMap": "Saffron City Gym",
+      "tarX": 22,
+      "tarY": 7,
+      "conditions": []
+    }, {
+      "x": 2,
+      "y": 7,
+      "targetMap": "Saffron City Gym",
+      "tarX": 15,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 3,
+      "targetMap": "Saffron City Gym",
+      "tarX": 18,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 7,
+      "targetMap": "Saffron City Gym",
+      "tarX": 2,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 3,
+      "targetMap": "Saffron City Gym",
+      "tarX": 22,
+      "tarY": 12,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 7,
+      "targetMap": "Saffron City Gym",
+      "tarX": 2,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 3,
+      "targetMap": "Saffron City Gym",
+      "tarX": 22,
+      "tarY": 21,
+      "conditions": []
+    }, {
+      "x": 28,
+      "y": 7,
+      "targetMap": "Saffron City Gym",
+      "tarX": 2,
+      "tarY": 21,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 3,
+      "targetMap": "Saffron City Gym",
+      "tarX": 22,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 7,
+      "targetMap": "Saffron City Gym",
+      "tarX": 8,
+      "tarY": 12,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 3,
+      "targetMap": "Saffron City Gym",
+      "tarX": 8,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 7,
+      "targetMap": "Saffron City Gym",
+      "tarX": 2,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 16,
+      "targetMap": "Saffron City Gym",
+      "tarX": 15,
+      "tarY": 23,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 25,
+      "y": 2,
+      "direction": "down",
+      "npcType": "Male 3",
+      "isTrainer": true,
+      "name": "Psychic Johan",
+      "dialogue": [ "Does our unseen power scare you?" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 2,
+      "direction": "down",
+      "npcType": "Male 3",
+      "isTrainer": true,
+      "name": "Psychic Tyron",
+      "dialogue": [ "Power alone isn't enough to win in the world of Pokemon?" ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 11,
+      "direction": "down",
+      "npcType": "Male 3",
+      "isTrainer": true,
+      "name": "Psychic Preston",
+      "dialogue": [ "The Saffron City Gym is famous for training psychics." ],
+      "number": 2,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 20,
+      "direction": "down",
+      "npcType": "Male 3",
+      "isTrainer": true,
+      "name": "Psychic Cameron",
+      "dialogue": [ "Sabrina is young but she's also our highly skilled leader." ],
+      "number": 3,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 2,
+      "direction": "down",
+      "npcType": "Female 5",
+      "isTrainer": true,
+      "name": "Channeler Tasha",
+      "dialogue": [ "I can feel it..", "..a trainer like no other..", "...too weak for me." ],
+      "number": 4,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 11,
+      "direction": "down",
+      "npcType": "Female 5",
+      "isTrainer": true,
+      "name": "Channeler Amanda",
+      "dialogue": [ "Sabrina is far younger than I, but she has earned my respect." ],
+      "number": 5,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 20,
+      "direction": "down",
+      "npcType": "Female 5",
+      "isTrainer": true,
+      "name": "Channeler Stacy",
+      "dialogue": [ "Pokemon take on the appearance of their trainers." ],
+      "number": 6,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 12,
+      "direction": "down",
+      "npcType": "Sabrina",
+      "isTrainer": true,
+      "name": "Sabrina",
+      "dialogue": [ "I hada a vision of your arrival.", "I have had psychic powers since I was a child.", "It started when a spoon I carelessly tossed bent.", "I dislike battling, but if you wish, I will show you my powers!" ],
+      "number": 7,
+      "isGymLeader": true,
+      "defeatDialogue": [ "This loss shocks me! But, a loss is a loss.", "I admit, I didn't work hard enough to win.", "Your victory has earned you the Marsh Badge." ],
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

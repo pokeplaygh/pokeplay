@@ -1,0 +1,4092 @@
+[
+ {
+  "id": "creditShop",
+  "currency": "credit",
+  "items": [
+   {
+    "name": "7 Day GM Ticket",
+    "description": "Gold Membership for 7 days:\n+50% exp and money\n+50% UC/R/VR/ER/L encounter rates\n+20% shiny rate",
+    "cost": 5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "30 Day GM Ticket",
+    "description": "Gold Membership for 30 days:\n+50% exp and money\n+50% UC/R/VR/ER/L encounter rates\n+20% shiny rate",
+    "cost": 15,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "IV Reset",
+    "description": "Feeding this to a pokemon will generate new IVs.",
+    "cost": 5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "World Blessing",
+    "description": "Applies +10% experience for all players for 1 hour. If used while another World Blessing is active, an additional 10% will be added up to 100%.",
+    "cost": 2,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Mystery Box",
+    "description": "Contains a random prize. 0.1% chance for Jackpot; every 30th box is a rare prize.",
+    "cost": 0.9,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Evolutional Stone Box",
+    "description": "Contains a random evolutional stone. 1% chance of a Mega Stone; every 10th box is a Mega Stone.",
+    "cost": 2,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "TM Box",
+    "description": "Contains a random TM. 1% chance of a TM Bundle; every 20th box is a TM Bundle.",
+    "cost": 1.5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Decorative Box",
+    "description": "Contains a random credit shop decorative item. Has a 1% chance to drop a box exclusive decorative item!",
+    "cost": 5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Starter Pokemon Box",
+    "description": "Contains a random starter pokemon. Grants dex entry. Has a 1% chance to drop a onesie of the starter you receive!",
+    "cost": 8,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Pokemon Box",
+    "description": "1% Chance for Meloetta, otherwise contains one of the following pokemon: Eevee, Lapras, Porygon, Tyrogue, Lickitung, Togepi, Swirlix, Flabebe.",
+    "cost": 10,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Appearance Reset",
+    "description": "Allows you to reselect your base avatar, hair, clothes, etc.",
+    "cost": 2,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Item Bomb",
+    "description": "Gives prizes to random online players. The user will always receive 1 item.",
+    "cost": 10,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "EV Reset",
+    "description": "Feeding this to a pokemon will reset all of its effort values back to 0.",
+    "cost": 0.5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Portable PC",
+    "description": "You can place a Portable PC on any map, which allows you to heal pokemon and access storage for 1 hour.",
+    "cost": 2,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Honey",
+    "description": "You can spread Honey on any map, which increase the encounter rate of all pokemon (except common) by 25% for 1 hour, for all players.",
+    "cost": 5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Shiny Lure",
+    "description": "When used, increases the chance for all players on the same map to encounter a shiny pokemon by 25% for 1 hour. Consumed on use.",
+    "cost": 5,
+    "type": "item",
+    "category": "default"
+   },
+   {
+    "name": "Dye",
+    "description": "Used to change the color of any decorative item. One time use. Dyed items become untradeable.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Dye Remover",
+    "description": "Used to remove the dye from a decorative item. One time use.",
+    "cost": 1,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Aerodactyl Wings",
+    "description": "Decorative Aerodactyl Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Articuno Wings",
+    "description": "Decorative Articuno Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Beautifly Wings",
+    "description": "Decorative Beautifly Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bulbasaur Backpack",
+    "description": "Decorative Bulbasaur Backpack.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Butterfree Wings",
+    "description": "Decorative Butterfree Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Charizard Wings",
+    "description": "Decorative Charizard Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Charizard X Wings",
+    "description": "Decorative Mega Charizard X Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Charizard Y Wings",
+    "description": "Decorative Mega Charizard Y Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Cofagrigus Arms",
+    "description": "Decorative Cofagrigus Arms.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Crobat Wings",
+    "description": "Decorative Crobat Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Dragonite Wings",
+    "description": "Decorative Dragonite Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Flygon Wings",
+    "description": "Decorative Flygon Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Ho-Oh Wings",
+    "description": "Decorative Ho-Oh Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Honchkrow Wings",
+    "description": "Decorative Honchkrow Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Jetpack",
+    "description": "Decorative Jetpack.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Katana",
+    "description": "Decorative Katana.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Dual Katanas",
+    "description": "Decorative Dual Katanas.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Latias Wings",
+    "description": "Decorative Latias Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Latios Wings",
+    "description": "Decorative Latios Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Lugia Wings",
+    "description": "Decorative Lugia Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Masquerain Wings",
+    "description": "Decorative Masquerain Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Mega Pinsir Wings",
+    "description": "Decorative Mega Pinsir Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Mega Sableye Backpack",
+    "description": "Decorative Mega Sableye Backpack.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Moltres Wings",
+    "description": "Decorative Moltres Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Ninjask Wings",
+    "description": "Decorative Ninjask Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pizza Cape",
+    "description": "Decorative Pizza Cape.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Plasma Blade",
+    "description": "Decorative Plasma Blade.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Dual Plasma Blades",
+    "description": "Decorative Dual Plasma Blades.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Salamence Wings",
+    "description": "Decorative Salamence Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Scizor Wings",
+    "description": "Decorative Scizor Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Skarmory Wings",
+    "description": "Decorative Skarmory Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Squirtle Backpack",
+    "description": "Decorative Squirtle Backpack.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Starmie Backpack",
+    "description": "Decorative Starmie Backpack.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Togekiss Wings",
+    "description": "Decorative Togekiss Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Tropius Wings",
+    "description": "Decorative Tropius Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Yanma Wings",
+    "description": "Decorative Yanma Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Zapdos Wings",
+    "description": "Decorative Zapdos Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Zubat Wings",
+    "description": "Decorative Zubat Wings.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Aqua Bandana",
+    "description": "Decorative Aqua Bandana.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Anubis Mask",
+    "description": "Decorative Anubis Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Backwards Cap",
+    "description": "Decorative Backwards Cap.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bandana",
+    "description": "Decorative Bandana.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bandana 2",
+    "description": "Decorative Bandana 2.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Beanie",
+    "description": "Decorative Beanie.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bidoof Mask",
+    "description": "Decorative Bidoof Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Birthday Hat",
+    "description": "Decorative Birthday Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bisharp Helmet",
+    "description": "Decorative Bisharp Helmet.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bucket Head",
+    "description": "Decorative Bucket Head.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bowtie",
+    "description": "Decorative Bowtie.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bug Catcher Hat",
+    "description": "Decorative Bug Catcher Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bunny Ears",
+    "description": "Decorative Bunny Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Cofagrigus Mask",
+    "description": "Decorative Cofagrigus Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Camper Hat",
+    "description": "Decorative Camper Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Cap",
+    "description": "Decorative Cap.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Captains Hat",
+    "description": "Decorative Captains Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Charizard Mask",
+    "description": "Decorative Charizard Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Chinchou Antennae",
+    "description": "Decorative Chinchou Antennae.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Chefs Hat",
+    "description": "Decorative Chefs Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Clay Hat",
+    "description": "Decorative Clay Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Clefable Ears",
+    "description": "Decorative Clefable Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Clefairy Mask",
+    "description": "Decorative Clefairy Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Cowboy Hat",
+    "description": "Decorative Cowboy Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Cubone Mask",
+    "description": "Decorative Cubone Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Drake Hat",
+    "description": "Decorative Drake Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Eevee Ears",
+    "description": "Decorative Eevee Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Entei Mask",
+    "description": "Decorative Entei Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Evil Bear Mask",
+    "description": "Decorative Evil Bear Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Fedora",
+    "description": "Decorative Fedora.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Fennekin Ears",
+    "description": "Decorative Fennekin Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Fisherman Hat",
+    "description": "Decorative Fisherman Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Foongus Hat",
+    "description": "Decorative Foongus Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Froakie Hat",
+    "description": "Decorative Froakie Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Googly Eye Glasses",
+    "description": "Decorative Googly Eye Glasses.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Greninja Scarf",
+    "description": "Decorative Greninja Scarf.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Guy Fawkes Mask",
+    "description": "Decorative Guy Fawkes Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hamburger Head",
+    "description": "Decorative Hamburger Head.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hard Hat",
+    "description": "Decorative Hard Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hipster Glasses",
+    "description": "Decorative Hipster Glasses.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Honchkrow Hat",
+    "description": "Decorative Honchkrow Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Kings Rock Crown",
+    "description": "Decorative Kings Rock Crown.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Knight Helmet",
+    "description": "Decorative Knight Helmet.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Lickitung Mask",
+    "description": "Decorative Lickitung Mask. Lick Lick!",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Litten Ears",
+    "description": "Decorative Litten Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Ludicolo Mask",
+    "description": "Decorative Ludicolo Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Lunatone Mask",
+    "description": "Decorative Lunatone Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Magikarp Hat",
+    "description": "Decorative Magikarp Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Magma Hood",
+    "description": "Decorative Magma Hood.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Marshmallow Head",
+    "description": "Decorative Marshmallow Head.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Military Hat",
+    "description": "Decorative Military Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Mining Helmet",
+    "description": "Decorative Mining Helmet.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Motorcycle Helmet",
+    "description": "Decorative Motorcycle Helmet.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Munchlax Mask",
+    "description": "Decorative Munchlax Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Neko Headphones",
+    "description": "Decorative Neko Headphones.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Noibat Ears",
+    "description": "Decorative Noibat Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Nurse Hat",
+    "description": "Decorative Nurse Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Ninja Mask",
+    "description": "Decorative Ninja Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Omanyte Beard",
+    "description": "Decorative Omanyte Beard.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Omastar Mask",
+    "description": "Decorative Omastar Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Party Hat",
+    "description": "Decorative Party Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Panda Head",
+    "description": "Decorative Panda Head.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Paper Bag Mask",
+    "description": "Decorative Paper Bag Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pichu Ears",
+    "description": "Decorative Pichu Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pig Nose",
+    "description": "Decorative Pig Nose.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pikachu Hat",
+    "description": "Decorative Pikachu Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pinsir Horns",
+    "description": "Decorative Pinsir Horns.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Police Hat",
+    "description": "Decorative Police Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Psyduck Mask",
+    "description": "Decorative Psyduck Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hair Ribbon",
+    "description": "Decorative Hair Ribbon.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hair Ribbon 2",
+    "description": "Decorative Hair Ribbon 2.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hair Ribbon 3",
+    "description": "Decorative Hair Ribbon 3.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Headband",
+    "description": "Decorative Headband.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Headphones",
+    "description": "Decorative Headphones.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Hooded Mask",
+    "description": "Decorative Hooded Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Raikou Mask",
+    "description": "Decorative Raikou Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Rainbow Flag",
+    "description": "Decorative Rainbow Flag.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Rainbow Hat",
+    "description": "Decorative Rainbow Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Rams Ribbon",
+    "description": "Decorative Rams Ribbon.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Rems Ribbon",
+    "description": "Decorative Rems Ribbon.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Sailor Hat",
+    "description": "Decorative Sailor Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Scizor Mask",
+    "description": "Decorative Scizor Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Shark Head",
+    "description": "Decorative Shark Head.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Skitty Ears",
+    "description": "Decorative Skitty Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Slowking Crown",
+    "description": "Decorative Slowking Crown.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Slowpoke Mask",
+    "description": "Decorative Slowpoke Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Snowboard Mask",
+    "description": "Decorative Snowboard Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Solrock Mask",
+    "description": "Decorative Solrock Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Space Helmet",
+    "description": "Decorative Space Helmet.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Squirtle Glasses",
+    "description": "Decorative Squirtle Glasses.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Steampunk Cat Mask",
+    "description": "Decorative Steampunk Cat Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Steampunk Helmet",
+    "description": "Decorative Steampunk Helmet.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Straw Hat",
+    "description": "Decorative Straw Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Suicune Mask",
+    "description": "Decorative Suicune Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Sunglasses",
+    "description": "Decorative Sunglasses.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Surgical Mask",
+    "description": "Decorative Surgical Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Team Rocket Hat",
+    "description": "Decorative Team Rocket Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Teddiursa Hat",
+    "description": "Decorative Teddiursa Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Tiara",
+    "description": "Decorative Tiara.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Tie",
+    "description": "Decorative Tie.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Top Hat",
+    "description": "Decorative Top Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Trainer Hat",
+    "description": "Decorative Trainer Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Umbreon Ears",
+    "description": "Decorative Umbreon Ears.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Unicorn Mask",
+    "description": "Decorative Unicorn Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Wallace Hat",
+    "description": "Decorative Wallace Hat.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "White Beanie",
+    "description": "Decorative White Beanie.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Wobbuffet Mask",
+    "description": "Decorative Wobbuffet Mask.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Ampharos Tail",
+    "description": "Decorative Ampharos Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Chimchar Tail",
+    "description": "Decorative Chimchar Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Marill Tail",
+    "description": "Decorative Marill Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Mew Tail",
+    "description": "Decorative Mew Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Mewtwo Tail",
+    "description": "Decorative Mewtwo Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pachirisu Tail",
+    "description": "Decorative Pachirisu Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Pikachu Tail",
+    "description": "Decorative Pikachu Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Umbreon Tail",
+    "description": "Decorative Umbreon Tail.",
+    "cost": 5,
+    "type": "item",
+    "category": "deco"
+   },
+   {
+    "name": "Bike (Black)",
+    "description": "Black Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Cyan)",
+    "description": "Cyan Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Green)",
+    "description": "Green Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Orange)",
+    "description": "Orange Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Pink)",
+    "description": "Pink Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Purple)",
+    "description": "Purple Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Red)",
+    "description": "Red Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (White)",
+    "description": "White Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bike (Yellow)",
+    "description": "Yellow Bike. No shiny version",
+    "cost": 5,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Dirt Bike",
+    "description": "Dirt Bike. No shiny version",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Motorcycle",
+    "description": "Motorcycle. No shiny version",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Sports Bike",
+    "description": "Sports Bike. No shiny version",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Absol Mount",
+    "description": "Absol Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Aerodactyl Mount",
+    "description": "Aerodactyl Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Aggron Mount",
+    "description": "Aggron Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Arcanine Mount",
+    "description": "Arcanine Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Arceus Mount",
+    "description": "Arceus Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Articuno Mount",
+    "description": "Articuno Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Ashe Butterfree Mount",
+    "description": "Ashe Butterfree Mount. No shiny version",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Bidoof Mount",
+    "description": "Bidoof Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Camel Mount",
+    "description": "Camel Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Charizard Mount",
+    "description": "Charizard Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Chansey Mount",
+    "description": "Chansey Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Cobalion Mount",
+    "description": "Cobalion Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Cresselia Mount",
+    "description": "Cresselia Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Dialga Mount",
+    "description": "Dialga Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Dodrio Mount",
+    "description": "Dodrio Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Entei Mount",
+    "description": "Entei Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Feraligatr Mount",
+    "description": "Feraligatr Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Flygon Mount",
+    "description": "Flygon Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Giratina Mount",
+    "description": "Giratina Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Glaceon Mount",
+    "description": "Glaceon Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Groudon Mount",
+    "description": "Groudon Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Heatran Mount",
+    "description": "Heatran Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Ho-oh Mount",
+    "description": "Ho-oh Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Houndoom Mount",
+    "description": "Houndoom Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Jolteon Mount",
+    "description": "Jolteon Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Kangaskhan Mount",
+    "description": "Kangaskhan Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Keldeo Mount",
+    "description": "Keldeo Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Latias Mount",
+    "description": "Latias Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Latios Mount",
+    "description": "Latios Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Lugia Mount",
+    "description": "Lugia Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Manectric Mount",
+    "description": "Manectric Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Mechadoof Mount",
+    "description": "Mechadoof Mount. No shiny version",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Mecha Mew Mount",
+    "description": "Mecha Mew Mount. No shiny version",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Metagross Mount",
+    "description": "Metagross Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Moltres Mount",
+    "description": "Moltres Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Ninetales Mount",
+    "description": "Ninetales Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Palkia Mount",
+    "description": "Palkia Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Raikou Mount",
+    "description": "Raikou Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Rapidash Mount",
+    "description": "Rapidash Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Rayquaza Mount",
+    "description": "Rayquaza Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Shadow Lugia Mount",
+    "description": "Shadow Lugia Mount. No shiny version",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Shaymin Mount",
+    "description": "Shaymin Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Shuckle Mount",
+    "description": "Shuckle Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Stantler Mount",
+    "description": "Stantler Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Staraptor Mount",
+    "description": "Staraptor Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Suicune Mount",
+    "description": "Suicune Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Sylveon Mount",
+    "description": "Sylveon Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Talonflame Mount",
+    "description": "Talonflame Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Terrakion Mount",
+    "description": "Terrakion Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Togekiss Mount",
+    "description": "Togekiss Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Torkoal Mount",
+    "description": "Torkoal Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Train Mount",
+    "description": "Train Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Typhlosion Mount",
+    "description": "Typhlosion Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Tyranitar Mount",
+    "description": "Tyranitar Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Umbreon Mount",
+    "description": "Umbreon Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Venusaur Mount",
+    "description": "Venusaur Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Virizion Mount",
+    "description": "Virizion Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Zapdos Mount",
+    "description": "Zapdos Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Zekrom Mount",
+    "description": "Zekrom Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Crawdaunt Mount",
+    "description": "Crawdaunt Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Kyogre Mount",
+    "description": "Kyogre Surf Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Lapras Mount",
+    "description": "Lapras Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Manaphy Mount",
+    "description": "Manaphy Surf Mount.",
+    "cost": 20,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Mantine Mount",
+    "description": "Mantine Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Milotic Mount",
+    "description": "Milotic Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Pelipper Mount",
+    "description": "Pelipper Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Shellder Mount",
+    "description": "Shellder Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Sharpedo Mount",
+    "description": "Sharpedo Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Spheal Mount",
+    "description": "Spheal Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Starmie Mount",
+    "description": "Starmie Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Snorlax Mount",
+    "description": "Snorlax Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Swanna Mount",
+    "description": "Swanna Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Tentacruel Mount",
+    "description": "Tentacruel Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Tirtouga Mount",
+    "description": "Tirtouga Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Vaporeon Mount",
+    "description": "Vaporeon Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Wailmer Mount",
+    "description": "Wailmer Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Whiscash Mount",
+    "description": "Whiscash Surf Mount.",
+    "cost": 10,
+    "type": "item",
+    "category": "mount"
+   },
+   {
+    "name": "Lucky Egg",
+    "description": "Increases EXP by 25% when held by the lead Pokemon.\nEaster event only. Craft with a Shiny Charm to make a Shiny Egg.",
+    "cost": 20,
+    "type": "item",
+    "category": "event",
+    "season": "easter"
+   },
+   {
+    "name": "500 Credit Voucher",
+    "description": "A voucher that can be redeemed by the owner for 500 credits",
+    "cost": 5,
+    "type": "item",
+    "category": "voucher"
+   },
+   {
+    "name": "1000 Credit Voucher",
+    "description": "A voucher that can be redeemed by the owner for 1,000 credits",
+    "cost": 10,
+    "type": "item",
+    "category": "voucher"
+   },
+   {
+    "name": "2000 Credit Voucher",
+    "description": "A voucher that can be redeemed by the owner for 2,000 credits",
+    "cost": 20,
+    "type": "item",
+    "category": "voucher"
+   },
+   {
+    "name": "5000 Credit Voucher",
+    "description": "A voucher that can be redeemed by the owner for 5,000 credits",
+    "cost": 50,
+    "type": "item",
+    "category": "voucher"
+   },
+   {
+    "name": "10000 Credit Voucher",
+    "description": "A voucher that can be redeemed by the owner for 10,000 credits",
+    "cost": 100,
+    "type": "item",
+    "category": "voucher"
+   }
+  ]
+ },
+ {
+  "id": "pokemart",
+  "currency": "pokedollar",
+  "items": [
+   {
+    "name": "Poke Ball",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Great Ball",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Ultra Ball",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Potion",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Super Potion",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Hyper Potion",
+    "cost": 1250,
+    "type": "item"
+   },
+   {
+    "name": "Revive",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Escape Rope",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Repel",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Max Repel",
+    "cost": 600,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "celadonF2",
+  "currency": "pokedollar",
+  "items": [
+   {
+    "name": "Poke Ball",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Great Ball",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Ultra Ball",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Potion",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Super Potion",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Hyper Potion",
+    "cost": 1250,
+    "type": "item"
+   },
+   {
+    "name": "Revive",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Escape Rope",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Repel",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Max Repel",
+    "cost": 600,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "celadonF3",
+  "currency": "pokedollar",
+  "items": [
+   {
+    "name": "HP Up",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Protein",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Iron",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Calcium",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Zinc",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Carbos",
+    "cost": 10000,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "celadonF4",
+  "currency": "pokedollar",
+  "items": [
+   {
+    "name": "TM05 - Roar",
+    "cost": 5000,
+    "type": "item"
+   },
+   {
+    "name": "TM28 - Dig",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "TM43 - Secret Power",
+    "cost": 50000,
+    "type": "item"
+   },
+   {
+    "name": "TM15 - Hyper Beam",
+    "cost": 80000,
+    "type": "item"
+   },
+   {
+    "name": "TM31 - Brick Break",
+    "cost": 40000,
+    "type": "item"
+   },
+   {
+    "name": "TM45 - Attract",
+    "cost": 10000,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "vermilionPokemart",
+  "currency": "pokedollar",
+  "items": [
+   {
+    "name": "Poke Ball",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Great Ball",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Ultra Ball",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Potion",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Super Potion",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Hyper Potion",
+    "cost": 1250,
+    "type": "item"
+   },
+   {
+    "name": "Revive",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Escape Rope",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Vermilion Rope",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Repel",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Max Repel",
+    "cost": 600,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "ppShop",
+  "currency": "pp",
+  "items": [
+   {
+    "name": "Metagrossite",
+    "cost": 50000,
+    "type": "item"
+   },
+   {
+    "name": "Steelixite",
+    "cost": 35000,
+    "type": "item"
+   },
+   {
+    "name": "Halo",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Angel Wings",
+    "cost": 7500,
+    "type": "item"
+   },
+   {
+    "name": "Choice Band",
+    "cost": 6000,
+    "type": "item"
+   },
+   {
+    "name": "Choice Scarf",
+    "cost": 6000,
+    "type": "item"
+   },
+   {
+    "name": "Choice Specs",
+    "cost": 6000,
+    "type": "item"
+   },
+   {
+    "name": "Ancient Key (Tooth Half)",
+    "cost": 15000,
+    "type": "item"
+   },
+   {
+    "name": "Amie Stone",
+    "cost": 20000,
+    "type": "item"
+   },
+   {
+    "name": "Crown",
+    "cost": 100000,
+    "type": "item"
+   },
+   {
+    "name": "Jirachi",
+    "cost": 150000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Gold Cape",
+    "cost": 100000,
+    "type": "item"
+   },
+   {
+    "name": "Money Glasses",
+    "cost": 100000,
+    "type": "item"
+   },
+   {
+    "name": "Marshadow",
+    "cost": 150000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Type: Null",
+    "cost": 10000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Bug Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Dark Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Dragon Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Electric Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Fairy Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Fighting Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Fire Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Flying Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Ghost Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Grass Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Ground Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Ice Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Poison Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Psychic Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Rock Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Steel Memory",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Water Memory",
+    "cost": 1000,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "eliteShop",
+  "currency": "elitetoken",
+  "items": [
+   {
+    "name": "Virizion",
+    "cost": 150,
+    "type": "pokemon"
+   },
+   {
+    "name": "Shiny Charm",
+    "cost": 30,
+    "type": "item"
+   },
+   {
+    "name": "AFK Rod",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "Exp Share (Enhanced)",
+    "cost": 20,
+    "type": "item"
+   },
+   {
+    "name": "Cleanse Tag",
+    "cost": 10,
+    "type": "item"
+   },
+   {
+    "name": "Transfer Move Ticket",
+    "cost": 15,
+    "type": "item"
+   },
+   {
+    "name": "Smoke Ball",
+    "cost": 20,
+    "type": "item"
+   },
+   {
+    "name": "Old Sea Map",
+    "cost": 125,
+    "type": "item"
+   },
+   {
+    "name": "Necrozma",
+    "cost": 450,
+    "type": "pokemon"
+   },
+   {
+    "name": "Zeraora",
+    "cost": 300,
+    "type": "pokemon"
+   },
+   {
+    "name": "Banettite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Glalitite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Abomasite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Heracronite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Gengarite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Aggronite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Treasure Key",
+    "cost": 1,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "battleTowerPrizeShop",
+  "currency": "towertoken",
+  "items": [
+   {
+    "name": "Synchronize Stone",
+    "cost": 20000,
+    "type": "item"
+   },
+   {
+    "name": "Alakazite",
+    "cost": 12500,
+    "type": "item"
+   },
+   {
+    "name": "Absolite",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Eviolite",
+    "cost": 6000,
+    "type": "item"
+   },
+   {
+    "name": "Power Herb",
+    "cost": 7500,
+    "type": "item"
+   },
+   {
+    "name": "Flame Orb",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Toxic Orb",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Everstone",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Bronzor",
+    "cost": 1000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Spritzee",
+    "cost": 600,
+    "type": "pokemon"
+   },
+   {
+    "name": "Skrelp",
+    "cost": 350,
+    "type": "pokemon"
+   },
+   {
+    "name": "Cleffa",
+    "cost": 300,
+    "type": "pokemon"
+   },
+   {
+    "name": "Abra",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Growlithe",
+    "cost": 50,
+    "type": "pokemon"
+   },
+   {
+    "name": "Zygarde",
+    "cost": 40000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Hoopa",
+    "cost": 32500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Cobalion",
+    "cost": 30000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Necrozma",
+    "cost": 35000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Zygarde Mount",
+    "cost": 10000,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "clanWarsShop",
+  "currency": "clanwartoken",
+  "items": [
+   {
+    "name": "Azelf",
+    "cost": 2500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Latias",
+    "cost": 2500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Latios",
+    "cost": 2500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Soul Dew",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Lopunnite",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Larvitar",
+    "cost": 800,
+    "type": "pokemon"
+   },
+   {
+    "name": "Ancient Key (Loop Half)",
+    "cost": 700,
+    "type": "item"
+   },
+   {
+    "name": "Life Orb",
+    "cost": 600,
+    "type": "item"
+   },
+   {
+    "name": "Assault Vest",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Eviolite",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Cameruptite",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Metronome",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "Leftovers",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Tutor Move Ticket",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "Egg Move Ticket",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "Keldeo",
+    "cost": 3000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Kyurem",
+    "cost": 2500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tornadus Mount",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Latiasite",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Latiosite",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Landorus",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tornadus",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Thundurus",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Lele",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Koko",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Bulu",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Fini",
+    "cost": 4000,
+    "type": "pokemon"
+   }
+  ]
+ },
+ {
+  "id": "casinoPrizeShop",
+  "currency": "casinotoken",
+  "items": [
+   {
+    "name": "Hunter Charm",
+    "cost": 3500000,
+    "type": "item"
+   },
+   {
+    "name": "Rare Charm",
+    "cost": 2500000,
+    "type": "item"
+   },
+   {
+    "name": "Greed Charm",
+    "cost": 2500000,
+    "type": "item"
+   },
+   {
+    "name": "Galladite",
+    "cost": 75000,
+    "type": "item"
+   },
+   {
+    "name": "Sablenite",
+    "cost": 75000,
+    "type": "item"
+   },
+   {
+    "name": "Beldum",
+    "cost": 100000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Slakoth",
+    "cost": 40000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Riolu",
+    "cost": 30000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Up-Grade",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "Dubious Disc",
+    "cost": 17500,
+    "type": "item"
+   },
+   {
+    "name": "Moss Rock",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Ice Rock",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "HM - Waterfall",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Ralts",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Sableye",
+    "cost": 3500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Shuckle",
+    "cost": 10000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Expert Belt",
+    "cost": 15000,
+    "type": "item"
+   },
+   {
+    "name": "Macho Brace",
+    "cost": 40000,
+    "type": "item"
+   },
+   {
+    "name": "Budew",
+    "cost": 20000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Drop Rate Blessing",
+    "cost": 5000,
+    "type": "item"
+   },
+   {
+    "name": "TM10 - Hidden Power",
+    "cost": 10000,
+    "type": "item"
+   },
+   {
+    "name": "HM - Defog",
+    "cost": 7500,
+    "type": "item"
+   },
+   {
+    "name": "Focus Sash (Permanent)",
+    "cost": 50000,
+    "type": "item"
+   },
+   {
+    "name": "Focus Sash",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "IV Deductor",
+    "cost": 7500,
+    "type": "item"
+   },
+   {
+    "name": "Scope Lens",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Wide Lens",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "HM - Dive",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Master Ball",
+    "cost": 100000,
+    "type": "item"
+   },
+   {
+    "name": "Master Cape",
+    "cost": 30000,
+    "type": "item"
+   },
+   {
+    "name": "Ancient Key (Tooth Half)",
+    "cost": 30000,
+    "type": "item"
+   },
+   {
+    "name": "Choice Band",
+    "cost": 25000,
+    "type": "item"
+   },
+   {
+    "name": "Choice Scarf",
+    "cost": 25000,
+    "type": "item"
+   },
+   {
+    "name": "Choice Specs",
+    "cost": 25000,
+    "type": "item"
+   },
+   {
+    "name": "IV Gem",
+    "cost": 32500,
+    "type": "item"
+   },
+   {
+    "name": "Effort Brace",
+    "cost": 20000,
+    "type": "item"
+   },
+   {
+    "name": "Gardevoir Mount",
+    "cost": 50000,
+    "type": "item"
+   },
+   {
+    "name": "Greninja-Bond",
+    "cost": 150000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Lucarionite",
+    "cost": 75000,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "pvpPrizeShop",
+  "currency": "pvptoken",
+  "items": [
+   {
+    "name": "Deoxys",
+    "cost": 7000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Landorus",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Thundurus",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tornadus",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Lele",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Koko",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Bulu",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Fini",
+    "cost": 6000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Zeraora",
+    "cost": 5000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Cobalion",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Terrakion",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Hoopa",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Victini",
+    "cost": 4000,
+    "type": "pokemon"
+   },
+   {
+    "name": "Landorus Mount",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Thundurus Mount",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Medichamite",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Charizardite X",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Charizardite Y",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Blastoisinite",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Venusaurite",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Blazikenite",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Sceptilite",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Swampertite",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Pinsirite",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "Slowbronite",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "Altarianite",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "Scizorite",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "Kangaskhanite",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "Nihilego",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Buzzwole",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Pheromosa",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Xurkitree",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Celesteela",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Kartana",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Guzzlord",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Poipole",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Stakataka",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Blacephalon",
+    "cost": 1250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Honedge",
+    "cost": 900,
+    "type": "pokemon"
+   },
+   {
+    "name": "Axew",
+    "cost": 900,
+    "type": "pokemon"
+   },
+   {
+    "name": "Jangmo-o",
+    "cost": 600,
+    "type": "pokemon"
+   },
+   {
+    "name": "Hawlucha",
+    "cost": 600,
+    "type": "pokemon"
+   },
+   {
+    "name": "Darumaka",
+    "cost": 600,
+    "type": "pokemon"
+   },
+   {
+    "name": "Mimikyu",
+    "cost": 600,
+    "type": "pokemon"
+   },
+   {
+    "name": "Toxic Orb",
+    "cost": 600,
+    "type": "item"
+   },
+   {
+    "name": "Flame Orb",
+    "cost": 600,
+    "type": "item"
+   },
+   {
+    "name": "Scyther",
+    "cost": 500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Sneasel",
+    "cost": 500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Gligar",
+    "cost": 500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Mawile",
+    "cost": 500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Hippopotas",
+    "cost": 500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Pawniard",
+    "cost": 500,
+    "type": "pokemon"
+   },
+   {
+    "name": "Weakness Policy",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Air Balloon",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "White Herb",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Heat Rock",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Damp Rock",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Smooth Rock",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Event Move Ticket",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Red Card",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Eject Button",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Light Clay",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Protective Pads",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Safety Goggles",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Adrenaline Orb",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Mental Herb",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Icy Rock",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "iron Ball",
+    "cost": 250,
+    "type": "item"
+   },
+   {
+    "name": "Mienfoo",
+    "cost": 250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Vullaby",
+    "cost": 250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Bounsweet",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Dewpider",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Ferroseed",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Drilbur",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tangela",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Croagunk",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Black Belt",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Black Glasses",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Charcoal",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Dragon Fang",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Hard Stone",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Magnet",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Miracle Seed",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Mystic Water",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Never Melt Ice",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Poison Barb",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Sharp Beak",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Silk Scarf",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Silver Powder",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Soft Sand",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Spell Tag",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Twisted Spoon",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Electric Seed",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Grassy Seed",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Psychic Seed",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Misty Seed",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Terrain Extender",
+    "cost": 150,
+    "type": "item"
+   },
+   {
+    "name": "Throh",
+    "cost": 150,
+    "type": "pokemon"
+   },
+   {
+    "name": "Sawk",
+    "cost": 150,
+    "type": "pokemon"
+   },
+   {
+    "name": "Alomomola",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Scraggy",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Corphish",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Meditite",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Pineco",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Shroomish",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Fire Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Water Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Electric Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Grass Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Ice Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Fighting Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Poison Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Ground Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Flying Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Psychic Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Bug Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Rock Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Ghost Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Dragon Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Dark Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Steel Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Normal Gem",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Fairy Gem",
+    "cost": 100,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "shinyMerchantShop",
+  "currency": "shinyorb",
+  "items": [
+   {
+    "name": "Landorus",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tornadus",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Thundurus",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Lele",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Koko",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Bulu",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Tapu Fini",
+    "cost": 400,
+    "type": "pokemon"
+   },
+   {
+    "name": "Magearna",
+    "cost": 250,
+    "type": "pokemon"
+   },
+   {
+    "name": "Larvitar",
+    "cost": 200,
+    "type": "pokemon"
+   },
+   {
+    "name": "Charizardite X",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Charizardite Y",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Diancite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Gardevoirite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Mawilite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Blastoisinite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Venusaurite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Blazikenite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Sceptilite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Swampertite",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "White DNA Splicer",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Black DNA Splicer",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Reveal Glass",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "Prison Bottle",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "Gracidea",
+    "cost": 30,
+    "type": "item"
+   },
+   {
+    "name": "Zygarde Cell",
+    "cost": 30,
+    "type": "item"
+   },
+   {
+    "name": "N-Lunarizer",
+    "cost": 50,
+    "type": "item"
+   },
+   {
+    "name": "N-Solarizer",
+    "cost": 50,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "witchShop",
+  "currency": "brains",
+  "items": [
+   {
+    "name": "Mimikyu",
+    "cost": 150,
+    "type": "pokemon"
+   },
+   {
+    "name": "Marshadow Costume",
+    "cost": 125,
+    "type": "item"
+   },
+   {
+    "name": "Dhelmise",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Duskull",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Golett",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Sandile",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Pawniard",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Banette Mount",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "Ability Capsule",
+    "cost": 40,
+    "type": "item"
+   },
+   {
+    "name": "Carvanha",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Frillish",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Houndour",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Shuppet",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Murkrow",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Absol",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "TM12 - Taunt",
+    "cost": 20,
+    "type": "item"
+   },
+   {
+    "name": "TM79 - Dark Pulse",
+    "cost": 20,
+    "type": "item"
+   },
+   {
+    "name": "TM30 - Shadow Ball",
+    "cost": 10,
+    "type": "item"
+   },
+   {
+    "name": "TM Box",
+    "cost": 8,
+    "type": "item"
+   },
+   {
+    "name": "Trick Or Treat Bag",
+    "cost": 4,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "christmasShop",
+  "currency": "christmascoin",
+  "items": [
+   {
+    "name": "Shiny Weavile Costume",
+    "cost": 400,
+    "type": "item"
+   },
+   {
+    "name": "Regice Mount",
+    "cost": 300,
+    "type": "item"
+   },
+   {
+    "name": "Weavile Costume",
+    "cost": 200,
+    "type": "item"
+   },
+   {
+    "name": "Ice Pokemon Box",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Ability Capsule",
+    "cost": 75,
+    "type": "item"
+   },
+   {
+    "name": "TM13 - Ice Beam",
+    "cost": 60,
+    "type": "item"
+   },
+   {
+    "name": "TM Box",
+    "cost": 25,
+    "type": "item"
+   },
+   {
+    "name": "TM - Dazzling Gleam",
+    "cost": 20,
+    "type": "item"
+   },
+   {
+    "name": "TM14 - Blizzard",
+    "cost": 20,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "summerShop",
+  "currency": "seashell",
+  "items": [
+   {
+    "name": "Shiny Summer Victini Costume",
+    "cost": 200,
+    "type": "item"
+   },
+   {
+    "name": "Summer Victini Costume",
+    "cost": 100,
+    "type": "item"
+   },
+   {
+    "name": "Numel",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Litwick",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Larvesta",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Fletchling",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Salandit",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Feebas",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Mareanie",
+    "cost": 100,
+    "type": "pokemon"
+   },
+   {
+    "name": "Ability Capsule",
+    "cost": 40,
+    "type": "item"
+   },
+   {
+    "name": "TM35 - Flamethrower",
+    "cost": 25,
+    "type": "item"
+   },
+   {
+    "name": "TM38 - Fire Blast",
+    "cost": 25,
+    "type": "item"
+   },
+   {
+    "name": "TM Box",
+    "cost": 20,
+    "type": "item"
+   },
+   {
+    "name": "Vulpix",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Growlithe",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Psyduck",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Staryu",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Magby",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Torkoal",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Mantine",
+    "cost": 25,
+    "type": "pokemon"
+   },
+   {
+    "name": "Fire Stone",
+    "cost": 5,
+    "type": "item"
+   },
+   {
+    "name": "Water Stone",
+    "cost": 5,
+    "type": "item"
+   },
+   {
+    "name": "Water Balloon",
+    "cost": 4,
+    "type": "item"
+   }
+  ]
+ },
+ {
+  "id": "anniversaryShop",
+  "currency": "anniversarytreat",
+  "items": [
+   {
+    "name": "Ability Capsule",
+    "cost": 4000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Solgaleo Mount",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Lunala Mount",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Dye",
+    "cost": 3000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Cloyster Mount",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Azumarill Mount",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Bulbasaur Mount",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Charmander Mount",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Anniversary Squirtle Mount",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Cynthia's Outfit",
+    "cost": 2000,
+    "type": "item"
+   },
+   {
+    "name": "Evolutional Stone Box",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "TM Box",
+    "cost": 1500,
+    "type": "item"
+   },
+   {
+    "name": "Cynthia's Hairpiece",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Solgaleo Glasses",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Lunala Cloak",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Wulfric's Coat",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "PokeNexus Ball Head",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Nebby Backpack",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Waterfall Wings",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Ivysaur Hat",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Blastoise Shell",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Mega Charizard X Mask",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Mystery Box",
+    "cost": 1000,
+    "type": "item"
+   },
+   {
+    "name": "Plain Cape",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Plain Party Hat",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Plain Paper Hat",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Plain Glasses",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Plain Scarf",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Plain Headband",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Chikorita Leaf",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Gnome Hat",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Fried Egg Cape",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Serperior Tail",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Scythe",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Wizard Hat",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Rotom Backpack",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Hoopa Horns",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Golett Backpack",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Candy Canes",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Candy Cane Bow",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Christmas Tree Hat",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Santas Bag Backpack",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Santa Top Hat",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Rubber Duck Mount",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Dye Remover",
+    "cost": 500,
+    "type": "item"
+   },
+   {
+    "name": "Rose",
+    "cost": 200,
+    "type": "item"
+   }
+  ]
+ }
+]

@@ -1,0 +1,527 @@
+/* Original look: a CENTERED battle WINDOW over the dimmed overworld (not full-screen). */
+.bt-root {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(8, 12, 20, 0.5);
+  font-family: system-ui, sans-serif;
+  color: #fff;
+}
+.bt-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(96vw, 1240px);
+}
+/* Floating top-center status box for the player's active Pokémon (original look). */
+.bt-status {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -56%);
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 14px 6px 9px;
+  background: linear-gradient(#fbfbfb, #e4e4e4);
+  border: 2px solid #c7c7c7;
+  border-radius: 11px;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.4);
+}
+.bt-status-ball {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+.bt-status-ball img { width: 26px; height: 26px; image-rendering: pixelated; }
+.bt-status-lv { font-size: 10px; font-weight: 800; color: #333; }
+.bt-status-info { display: flex; flex-direction: column; gap: 3px; width: 200px; }
+.bt-status-name { font-size: 13px; font-weight: 800; color: #1c1c1c; line-height: 1.05; }
+.bt-status-row { display: flex; align-items: center; gap: 5px; }
+.bt-status-tag {
+  font-size: 8px;
+  font-weight: 800;
+  color: #fff;
+  padding: 0 3px;
+  border-radius: 2px;
+  line-height: 1.5;
+}
+.bt-status-tag.hp { background: #b13030; }
+.bt-status-tag.exp { background: #2f6fb0; }
+.bt-status-bar {
+  flex: 1;
+  height: 7px;
+  background: #6a584a;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.bt-status-hpfill { height: 100%; background: #5cd35c; transition: width 0.4s; }
+.bt-status-hpfill.mid { background: #f3d23b; }
+.bt-status-hpfill.lo { background: #e0533d; }
+.bt-status-expfill { height: 100%; background: #38a0e0; transition: width 0.4s; }
+/* Log panel (left) + battle window (right), under the spanning VS banner. FIXED
+   height so the arena is constant and the log scrolls inside it (never drives size). */
+.bt-main {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  height: 388px; /* stage 380 + window top/bottom border (4+4) */
+}
+/* Dark battle-log panel (original): events stack, with the current prompt below. */
+.bt-log {
+  flex: 0 0 300px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(8, 11, 17, 0.92);
+  border: 2px solid #2a2f3a;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  color: #fff;
+}
+.bt-log-lines {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.bt-log-lines::-webkit-scrollbar { width: 6px; }
+.bt-log-lines::-webkit-scrollbar-thumb { background: #33394a; border-radius: 3px; }
+/* log lines attributed by actor: player = teal/left, opponent = red/right (matching the
+   VS banner), neutral effects = centred & muted, so it's clear who did what. */
+.bt-log-line { color: #e7ecf5; max-width: 90%; padding: 2px 9px; border-radius: 7px; }
+.bt-log-line.me {
+  align-self: flex-start; text-align: left; color: #d6f6f3;
+  border-left: 3px solid #38c9c1; background: rgba(56, 201, 193, 0.12);
+}
+.bt-log-line.foe {
+  align-self: flex-end; text-align: right; color: #ffe0dc;
+  border-right: 3px solid #f0655a; background: rgba(240, 101, 90, 0.12);
+}
+.bt-log-line:not(.me):not(.foe) {
+  align-self: center; text-align: center; color: #aab2c2; font-style: italic;
+}
+.bt-log-prompt {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #2a2f3a;
+  min-height: 22px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+/* "<player> VS <foe>" banner (window VS.png: teal left / red right + VS emblem). */
+.bt-vs {
+  position: relative;
+  height: 44px;
+  margin-bottom: 0; /* sits flush on top of the arena/log block (no overlap) */
+  background: url("/ui/VS.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+  z-index: 1;
+}
+.bt-vs-name {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 800;
+  font-size: 18px;
+  color: #fff;
+  text-shadow: 0 2px 3px rgba(0, 0, 0, 0.55);
+  max-width: 38%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bt-vs-name.me { left: 22px; }
+.bt-vs-name.foe { right: 22px; text-align: right; }
+/* The arena window — clean thin light frame (like the original's white-bordered
+   battle scene), so the VS banner sits flush on top with no title-strip seam. */
+.bt-window {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid #f3f1ea;
+  box-sizing: border-box;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+.bt-stage {
+  position: relative;
+  height: 380px; /* fixed — does NOT flex-grow with the log */
+  background: url("/ui/battle-grass.png") center / cover no-repeat;
+  image-rendering: pixelated;
+  overflow: hidden;
+}
+/* Action menu overlaid on the arena's bottom-left (original layout). */
+.bt-menu-wrap {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  width: 46%;
+  z-index: 4;
+}
+/* "Turn" badge (TurnBar2.png — "Turn" baked in) + a dark number box, top-right. */
+.bt-turn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  z-index: 3;
+}
+.bt-turn-label {
+  width: 58px;
+  height: 25px;
+  background: url("/ui/TurnBar2.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+}
+.bt-turn-n {
+  min-width: 25px;
+  height: 25px;
+  padding: 0 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #15171c;
+  border: 1px solid #000;
+  border-radius: 3px;
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+}
+.bt-foe, .bt-me { position: absolute; }
+.bt-foe { right: 9%; top: 9%; text-align: center; }
+.bt-me { left: 40%; bottom: 20%; text-align: center; } /* center-bottom: clears the bottom-left menu */
+.bt-sprite { width: 150px; height: 150px; image-rendering: pixelated; transition: transform .2s; }
+.bt-me .bt-sprite { width: 170px; height: 170px; }
+
+/* entry: combatants slide in */
+.bt-foe.enter { animation: bt-enter-r .55s ease both; }
+.bt-me.enter { animation: bt-enter-l .55s ease both; }
+@keyframes bt-enter-r { from { transform: translateX(90px); opacity: 0; } }
+@keyframes bt-enter-l { from { transform: translateX(-90px); opacity: 0; } }
+/* hit: shake + white flash */
+.bt-sprite.hit { animation: bt-hit .4s ease; }
+@keyframes bt-hit {
+  0%,100% { transform: translateX(0); filter: none; }
+  15% { filter: brightness(3) saturate(0); }
+  25% { transform: translateX(-7px); }
+  45% { transform: translateX(6px); filter: brightness(3) saturate(0); }
+  65% { transform: translateX(-4px); filter: none; }
+  85% { transform: translateX(2px); }
+}
+/* faint: drop + fade */
+.bt-sprite.fainted { animation: bt-faint .55s ease forwards; }
+@keyframes bt-faint { to { transform: translateY(60px); opacity: 0; } }
+/* stat stage change: colored glow pulse on the mon + a column of rising/falling arrows */
+.bt-sprite.statup { animation: bt-statup .8s ease; }
+.bt-sprite.statdown { animation: bt-statdown .8s ease; }
+@keyframes bt-statup {
+  0%,100% { filter: none; transform: translateY(0); }
+  30% { filter: drop-shadow(0 0 7px #35d0ff) drop-shadow(0 0 14px #35d0ff) brightness(1.18); transform: translateY(-6px); }
+  65% { filter: drop-shadow(0 0 4px #35d0ff); transform: translateY(0); }
+}
+@keyframes bt-statdown {
+  0%,100% { filter: none; transform: translateY(0); }
+  30% { filter: drop-shadow(0 0 7px #ff5a5a) drop-shadow(0 0 14px #ff5a5a) brightness(.88); transform: translateY(5px); }
+  65% { filter: drop-shadow(0 0 4px #ff5a5a); transform: translateY(0); }
+}
+.bt-statarrow {
+  position: absolute; left: 50%; top: 40%; transform: translateX(-50%);
+  font-size: 26px; line-height: .72; font-weight: 900; letter-spacing: -1px;
+  pointer-events: none; z-index: 6; text-align: center;
+}
+.bt-statarrow.up { color: #46d8ff; text-shadow: 0 0 4px #0a3a55, 0 2px 3px rgba(0,0,0,.6); animation: bt-arrow-up .85s ease-out forwards; }
+.bt-statarrow.down { color: #ff6b6b; text-shadow: 0 0 4px #5a0a0a, 0 2px 3px rgba(0,0,0,.6); animation: bt-arrow-down .85s ease-out forwards; }
+@keyframes bt-arrow-up {
+  0% { opacity: 0; transform: translateX(-50%) translateY(22px); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(-50%) translateY(-42px); }
+}
+@keyframes bt-arrow-down {
+  0% { opacity: 0; transform: translateX(-50%) translateY(-22px); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(-50%) translateY(42px); }
+}
+.bt-box-wrap { position: absolute; }
+.bt-foe .bt-box-wrap { left: -130px; top: -22px; }   /* higher, so the foe sprite is fully clear */
+.bt-me .bt-box-wrap { right: -150px; bottom: -50px; } /* lower + a touch right, so the player sprite is fully clear */
+/* Persistent stat-stage chips under the HP box (green = raised, red = lowered). */
+.bt-stats { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 4px; width: 220px; }
+.bt-stat {
+  font-size: 11px; font-weight: 800; line-height: 1; padding: 2px 5px; border-radius: 4px;
+  color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); white-space: nowrap;
+}
+.bt-stat.up { background: rgba(56, 201, 120, 0.92); border: 1px solid rgba(255, 255, 255, 0.25); }
+.bt-stat.down { background: rgba(224, 83, 61, 0.92); border: 1px solid rgba(255, 255, 255, 0.25); }
+
+/* authentic HP box: hpbar.png frame ("HP" baked) + colored fill at x26 */
+.bt-box { width: 220px; color: #fff; text-align: left; }
+.bt-boxtop {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 0 4px 2px; text-shadow: 0 1px 2px #000;
+}
+.bt-bname { font-weight: 700; font-size: 14px; }
+.bt-sync { color: #35d94a; font-weight: 800; margin-right: 3px; text-shadow: 0 1px 2px rgba(0,0,0,.6); } /* Synchronize match */
+.bt-blv { font-size: 12px; opacity: 0.9; }
+.bt-hpbar {
+  position: relative;
+  width: 220px; height: 17px;
+  background: url("/ui/hpbar.png") 0 0 / 100% 100% no-repeat;
+  image-rendering: pixelated;
+}
+.bt-hpfill {
+  position: absolute; left: 12.4%; top: 28%; height: 44%;
+  border-radius: 1px; transition: width 0.5s;
+}
+.bt-hpfill.hi { background: #5cd35c; }
+.bt-hpfill.mid { background: #f3d23b; }
+.bt-hpfill.lo { background: #e0533d; }
+.bt-hpnum { text-align: right; font-size: 12px; padding: 2px 4px 0; text-shadow: 0 1px 2px #000; }
+.bt-balls { display: flex; gap: 2px; padding: 2px 4px; }
+.bt-balls img { width: 16px; height: 16px; image-rendering: pixelated; }
+.bt-slot { width: 16px; height: 16px; }
+
+.bt-bottom {
+  height: 150px;
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #15171f;
+  border-top: 3px solid #6a78b0;
+  box-sizing: border-box;
+}
+.bt-msg {
+  flex: 1.4;
+  font-size: 18px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  line-height: 1.4;
+  border: 10px solid transparent;
+  border-image: url("/ui/messagebar.png") 10 fill stretch;
+  image-rendering: pixelated;
+}
+.bt-menu {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+/* battle buttons use the recovered gold Btn sprite */
+.bt-cmd, .bt-move {
+  border: 0;
+  background: url("/ui/Btn.png") 0 0 / 100% 100% no-repeat;
+  image-rendering: pixelated;
+  color: #3a2600;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.bt-cmd:hover, .bt-move:hover { filter: brightness(1.08); }
+.bt-cmd:active, .bt-move:active { filter: brightness(0.92); }
+.bt-cmd.back { grid-column: span 2; }
+.bt-move {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 4px 14px;
+  font-size: 15px;
+}
+.bt-move small { display: flex; justify-content: flex-start; gap: 8px; width: 100%; opacity: 0.9; font-weight: 600; font-size: 11px; }
+.bt-move small b { font-weight: 800; }
+/* Per-move type effectiveness vs the current opponent, bottom-right of the move button. */
+.bt-eff {
+  position: absolute; right: 7px; bottom: 6px;
+  font-size: 11px; font-weight: 900; line-height: 1; padding: 1px 5px; border-radius: 5px;
+  color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.5);
+}
+.bt-eff.super { background: #3fae5a; }
+.bt-eff.resist { background: #d98a2b; }
+.bt-eff.neutral { background: rgba(72, 72, 84, 0.8); }
+.bt-eff.immune { background: #b13030; }
+/* menu overlaid on the arena: give the grid buttons a fixed height + cap list height.
+   Lists (party/bag) get a dark backdrop so rows read cleanly over the grass. */
+.bt-menu-wrap .bt-menu { grid-auto-rows: 36px; }
+.bt-menu-wrap .bt-menu.list {
+  max-height: 250px;
+  background: rgba(8, 11, 17, 0.74);
+  border: 1px solid #2a2f3a;
+  border-radius: 8px;
+  padding: 7px;
+  box-sizing: border-box;
+}
+.bt-menu-wrap .bt-list { max-height: 196px; }
+
+/* list mode (bag / party) — compact 2-col scrollable grid so it stays tidy */
+.bt-menu.list { display: flex; flex-direction: column; gap: 6px; }
+.bt-list {
+  flex: 1;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  align-content: start;
+  padding-right: 2px;
+}
+.bt-listitem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #222a3d;
+  border: 1px solid #39456b;
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+  min-height: 30px;
+}
+.bt-listitem:hover:not(:disabled) { background: #2e3855; }
+.bt-listitem:disabled { opacity: 0.45; cursor: default; }
+.bt-listitem img { width: 24px; height: 24px; image-rendering: pixelated; flex: none; object-fit: contain; }
+.bt-listitem span { flex: 1; }
+.bt-listitem span small { opacity: 0.7; }
+.bt-listitem b { opacity: 0.85; font-size: 12px; font-weight: 600; }
+.bt-listitem.dead span { text-decoration: line-through; opacity: 0.7; }
+.bt-cmd.wide { width: 100%; height: 32px; font-size: 14px; }
+
+/* catch ball animation */
+.bt-catchball {
+  position: absolute;
+  left: 58px;
+  top: 56px;
+  width: 36px;
+  height: 36px;
+  image-rendering: pixelated;
+  transform-origin: center 82%;
+  z-index: 2;
+}
+/* thrown from the player's side: up and over, spinning, to where the Pokémon stands */
+.bt-catchball.throw { animation: bt-ball-throw .43s cubic-bezier(.3, .1, .6, 1) both; }
+@keyframes bt-ball-throw {
+  0%   { transform: translate(-300px, 150px) rotate(-540deg) scale(.7); }
+  55%  { transform: translate(-110px, -70px) rotate(-200deg) scale(.95); }
+  100% { transform: translate(0, -34px) rotate(0) scale(1); }
+}
+/* the Pokémon is inside: the ball drops to the ground and bounces to rest */
+.bt-catchball.drop { animation: bt-ball-drop .52s ease-in both; }
+@keyframes bt-ball-drop {
+  0%   { transform: translateY(-34px); }
+  45%  { transform: translateY(0); }
+  65%  { transform: translateY(-11px); }
+  82%  { transform: translateY(0); }
+  92%  { transform: translateY(-4px); }
+  100% { transform: translateY(0); }
+}
+/* one shake: rocks left, right, and back */
+.bt-catchball.shake { animation: bt-ball-shake .62s ease-in-out both; }
+@keyframes bt-ball-shake {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-26deg) translateX(-3px); }
+  60% { transform: rotate(24deg) translateX(3px); }
+  82% { transform: rotate(-8deg); }
+}
+.bt-catchball.held { filter: brightness(.6); transition: filter .35s; }
+.bt-catchball.burst { animation: bt-ball-burst .26s ease-out both; }
+@keyframes bt-ball-burst {
+  0%   { transform: scale(1); opacity: 1; filter: brightness(1); }
+  100% { transform: scale(1.9); opacity: 0; filter: brightness(3); }
+}
+
+/* status condition tag in the HP box */
+.bt-status {
+  font-size: 10px;
+  font-weight: 700;
+  background: #b85;
+  color: #fff;
+  border-radius: 3px;
+  padding: 0 4px;
+  vertical-align: middle;
+}
+
+/* Mega Evolve toggle in the move menu */
+/* Move menu = a column: small Mega tick on top, the 2x2 move grid, then Back. */
+.bt-menu.moves { display: flex; flex-direction: column; gap: 7px; }
+/* Moves (2x2 grid) on the left + Back to their RIGHT, bottom-aligned so it sits
+   next to the bottom-right move (same row, not below it). */
+.bt-moverow { display: flex; align-items: flex-end; gap: 7px; }
+.bt-movegrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 46px; gap: 7px; }
+.bt-moverow .bt-cmd.back { flex: 0 0 auto; width: 96px; height: 46px; grid-column: auto; }
+/* Mega Evolve = a small tickable box above the moves (left-aligned, not full width). */
+.bt-mega {
+  align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 3px 11px 3px 5px; cursor: pointer; font-weight: 800; font-size: 12px; color: #fff;
+  border: 0; border-radius: 6px;
+  background: linear-gradient(#9b5de5, #6a35c4);
+  box-shadow: 0 2px 0 rgba(0,0,0,.35);
+  text-shadow: 0 1px 2px rgba(0,0,0,.5);
+}
+.bt-mega-box {
+  width: 15px; height: 15px; flex: 0 0 auto;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.92); color: #6a35c4;
+  border-radius: 3px; font-size: 12px; font-weight: 900;
+}
+.bt-mega.armed { background: linear-gradient(#ff6fd8, #c026d3); }
+.bt-mega:hover { filter: brightness(1.08); }
+
+/* Double and triple battles (multi.ts): two or three Pokémon a side on the same stage. */
+.btm-mon { position: absolute; width: 150px; display: flex; flex-direction: column; align-items: center; z-index: 2; }
+.btm-mon.foe { top: 30px; }
+.btm-mon.me { bottom: 26px; flex-direction: column-reverse; }
+.btm-mon.empty { visibility: hidden; }
+.btm-mon .bt-sprite { width: 104px; height: 104px; object-fit: contain; }
+.btm-mon.me .bt-sprite { width: 118px; height: 118px; }
+.btm-mon.foe.enter { animation: bt-enter-r .55s ease both; }
+.btm-mon.me.enter { animation: bt-enter-l .55s ease both; }
+.btm-box { width: 138px; box-sizing: border-box; color: #fff; text-align: left; background: rgba(8, 11, 17, 0.5); border-radius: 6px; padding: 2px 4px 3px; }
+.btm-box .bt-boxtop { padding: 0 1px 1px; }
+.btm-box .bt-bname { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 98px; }
+.btm-box .bt-blv { font-size: 11px; }
+.btm-box .bt-hpbar { width: 130px; height: 11px; }
+.btm-box .bt-hpnum { font-size: 11px; padding: 1px 2px 0; }
+.btm-box .bt-stats { width: 130px; margin-top: 2px; }
+.btm-box .bt-stats:empty { display: none; }
+.btm-box .bt-stat { font-size: 9px; padding: 1px 3px; }
+/* whose turn it is to be given an order */
+.btm-mon.asking .btm-box { outline: 2px solid #ffd24a; }
+.btm-mon.asking .bt-sprite { filter: drop-shadow(0 0 6px #ffd24a); }
+/* who a move may be aimed at: click one */
+.btm-mon.target { cursor: pointer; z-index: 5; }
+.btm-mon.target .btm-box { outline: 2px solid #ff6b6b; }
+.btm-mon.target .bt-sprite { animation: btm-target .9s ease-in-out infinite; }
+@keyframes btm-target {
+  0%, 100% { filter: drop-shadow(0 0 3px #ff5a5a); }
+  50% { filter: drop-shadow(0 0 10px #ff5a5a) brightness(1.15); }
+}
+/* an attacker steps toward the other side */
+.btm-mon.me .bt-sprite.lunge { animation: btm-lunge-me .35s ease; }
+.btm-mon.foe .bt-sprite.lunge { animation: btm-lunge-foe .35s ease; }
+@keyframes btm-lunge-me { 50% { transform: translate(24px, -22px); } }
+@keyframes btm-lunge-foe { 50% { transform: translate(-24px, 22px); } }
+.btm-balls { position: absolute; display: flex; gap: 2px; z-index: 3; }
+.btm-balls img { width: 16px; height: 16px; image-rendering: pixelated; }
+.btm-balls.foe { left: 12px; top: 10px; }
+.btm-balls.me { right: 12px; bottom: 6px; }
+.btm-clock {
+  position: absolute; top: 6px; left: 50%; transform: translateX(-50%); padding: 3px 12px; border-radius: 10px;
+  background: rgba(0, 0, 0, 0.66); color: #fff; font: 600 13px system-ui, sans-serif; z-index: 5; pointer-events: none;
+}
+.btm-status { font-size: 9px; font-weight: 700; background: #b85; color: #fff; border-radius: 3px; padding: 0 3px; vertical-align: middle; }

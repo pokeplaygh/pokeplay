@@ -1,0 +1,106 @@
+{
+  "number": 404,
+  "name": "Hoenn Safari Zone Entrance",
+  "width": 11,
+  "height": 18,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Hoenn",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 5,
+      "y": 15,
+      "targetMap": "Route 121",
+      "tarX": 50,
+      "tarY": 6,
+      "conditions": []
+    }, {
+      "x": 5,
+      "y": 2,
+      "targetMap": "Hoenn Safari Zone",
+      "tarX": 67,
+      "tarY": 96,
+      "conditions": [ {
+          "type": 15,
+          "isNot": false,
+          "param1": null
+        } ]
+    } ],
+  "npcs": [ {
+      "x": 3,
+      "y": 9,
+      "direction": "right",
+      "npcType": "",
+      "isTrainer": false,
+      "name": "Ticket Seller",
+      "dialogue": [ "Your Hoenn Safari Zone ticket expires in +Math.floor(_root.hoennSafariTime2/3600)+ hours. You can purchase another ticket and extend the time." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "hoennSafariZoneTicket",
+      "conditions": [ {
+          "type": 15,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 3,
+      "y": 9,
+      "direction": "right",
+      "npcType": "",
+      "isTrainer": false,
+      "name": "Ticket Seller",
+      "dialogue": [ "You don’t have a Hoenn Safari Zone ticket. You can purchase one here." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "hoennSafariZoneTicket",
+      "conditions": [ {
+          "type": 15,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 2,
+      "y": 9,
+      "direction": "right",
+      "npcType": "Safari Zone Guy",
+      "isTrainer": false,
+      "name": "Ticket Seller",
+      "dialogue": [ "" ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "hoennSafariZoneTicket",
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [ {
+      "x": 5,
+      "y": 2,
+      "message": "You need a Hoenn Safari Ticket.",
+      "conditions": [ {
+          "type": 15,
+          "isNot": true,
+          "param1": null
+        } ]
+    } ],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

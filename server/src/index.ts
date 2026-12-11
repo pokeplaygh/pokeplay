@@ -1,0 +1,61 @@
+import { Server } from "@colyseus/core";
+import { reachableMaps } from "./mapgate.js";
+import { WebSocketTransport } from "@colyseus/ws-transport";
+import { stampPeer } from "./ip.js";
+import { WorldRoom } from "./rooms/WorldRoom.js";
+import { flushNow } from "./saves.js";
+import { flushWorldBossNow } from "./worldboss.js";
+import { createApiServer } from "./http-api.js";
+
+const PORT = Number(process.env.PORT) || 2567;
+const LB_PORT = Number(process.env.LB_PORT) || 2568;
+
+// On restart/shutdown (e.g. a deploy), flush any pending save to disk SYNC before
+// exiting, so an in-flight save is never lost in the debounce window.
+let shuttingDown = false;
+for (const sig of ["SIGTERM", "SIGINT"] as const) {
+  process.on(sig, () => {
+    if (shuttingDown) return;
+    shuttingDown = true;
+    try { flushNow(); console.log(`[saves] flushed on ${sig}`); } catch { /* ignore */ }
+    try { flushWorldBossNow(); } catch { /* ignore */ } // the World Boss's pool and damage tallies
+    process.exit(0);
+  });
+}
+
+// Last line of defence (audit 2026-12-08): a throw that escapes every handler is logged, the pending
+// saves are flushed, and the process keeps serving instead of dropping everyone.
+process.on("uncaughtException", (err) => {
+  console.error("[fatal-caught] uncaughtException:", err);
+  try { flushNow(); } catch { /* ignore */ }
+});
+process.on("unhandledRejection", (err) => {
+  console.error("[fatal-caught] unhandledRejection:", err);
+});
+
+const gameServer = new Server({
+  // The default WS maxPayload is only 4KB — far too small for our save blobs
+  // (party + PC storage + inventory + Pokédex). A save >4KB was overflowing the
+  // socket → the connection dropped and the client reconnected (e.g. on /catch,
+  // which triggers a save). Raise it generously to fit large saves.
+  // verifyClient runs at the handshake, with the socket: the one place the real peer address is known (ip.ts)
+  transport: new WebSocketTransport({ maxPayload: 8 * 1024 * 1024, verifyClient: (info: { req: import("node:http").IncomingMessage }) => { stampPeer(info.req); return true; } }),
+});
+
+// One room type for now; later: one room per map name via filterBy.
+gameServer.define("world", WorldRoom);
+
+// PP_BIND_HOST=127.0.0.1 keeps both ports off every outside interface (security follow-up
+// 2026-12-08): only the proxy on the same machine can reach them. Unset: every interface, as before.
+// Set it only once the proxy is known to forward to localhost/127.0.0.1.
+const BIND_HOST = process.env.PP_BIND_HOST || undefined;
+gameServer.listen(PORT, BIND_HOST);
+// Build the door graph (mapgate.ts) now, not on the first player's first step through a door.
+setTimeout(() => { try { reachableMaps({}); } catch (e) { console.warn("[mapgate] warm-up failed", e); } }, 0);
+console.log(`⚔  Poke Nexus server listening on ws://localhost:${PORT}`);
+
+// Website-facing HTTP API (leaderboard + trainer profile), on its own port so it
+// never interferes with Colyseus matchmaking. See http-api.ts.
+createApiServer().listen(LB_PORT, BIND_HOST as string, () =>
+  console.log(`📊 HTTP API (leaderboard + profile) on http://localhost:${LB_PORT}`),
+);

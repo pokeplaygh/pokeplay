@@ -1,0 +1,72 @@
+{
+  "number": 21,
+  "name": "Bill's House",
+  "width": 13,
+  "height": 12,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 6,
+      "y": 10,
+      "targetMap": "Route 25",
+      "tarX": 78,
+      "tarY": 11,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 7,
+      "y": 6,
+      "direction": "right",
+      "npcType": "Bill",
+      "isTrainer": false,
+      "name": "Bill",
+      "dialogue": [ "Hey there.", "You look like a nice person, do you think you can do me a favour?", "I was invited to the SS Anne Party, but I’m really not one for fancy-do’s.", "Why don’t you go for me?", "Thanks!" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "npcBill",
+      "conditions": [ {
+          "type": 4,
+          "isNot": true,
+          "param1": "SS Anne Ticket"
+        } ]
+    }, {
+      "x": 7,
+      "y": 6,
+      "direction": "right",
+      "npcType": "Bill",
+      "isTrainer": false,
+      "name": "Bill",
+      "dialogue": [ "The SS Anne is in Vermilion City. You better get moving!" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "npcBill",
+      "conditions": [ {
+          "type": 4,
+          "isNot": false,
+          "param1": "SS Anne Ticket"
+        } ]
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}
