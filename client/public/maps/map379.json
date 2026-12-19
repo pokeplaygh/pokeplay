@@ -1,0 +1,162 @@
+{
+  "number": 379,
+  "name": "Mossdeep City Gym",
+  "width": 31,
+  "height": 31,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Hoenn",
+  "battleBg": "purple",
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 15,
+      "y": 29,
+      "targetMap": "Mossdeep City",
+      "tarX": 50,
+      "tarY": 17,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 24,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 4,
+      "tarY": 29,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 24,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 26,
+      "tarY": 29,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 27,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 27,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 2,
+      "tarY": 18,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 18,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 16,
+      "tarY": 16,
+      "conditions": []
+    }, {
+      "x": 1,
+      "y": 6,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 8,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 6,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 5,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 29,
+      "y": 5,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 8,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 16,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 10,
+      "tarY": 18,
+      "conditions": []
+    }, {
+      "x": 29,
+      "y": 16,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 27,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 29,
+      "y": 27,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 26,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 9,
+      "targetMap": "Mossdeep City Gym",
+      "tarX": 15,
+      "tarY": 25,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 14,
+      "y": 3,
+      "direction": "down",
+      "npcType": "Tate",
+      "isTrainer": true,
+      "name": "Tate",
+      "dialogue": [ "Tate: Heh Heh Heh... Were you suprised?", "Liza: Tee Hee Hee... Were you suprised?", "Tate: That there are two Gym Leaders?", "Liza: That there are two Gym Leaders?" ],
+      "number": 0,
+      "isGymLeader": true,
+      "defeatDialogue": [ "..." ],
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 15,
+      "y": 3,
+      "direction": "down",
+      "npcType": "Liza",
+      "isTrainer": true,
+      "name": "Liza",
+      "dialogue": [ "Tate: Heh Heh Heh... Were you suprised?", "Liza: Tee Hee Hee... Were you suprised?", "Tate: That there are two Gym Leaders?", "Liza: That there are two Gym Leaders?" ],
+      "number": 1,
+      "isGymLeader": true,
+      "defeatDialogue": [ "..." ],
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

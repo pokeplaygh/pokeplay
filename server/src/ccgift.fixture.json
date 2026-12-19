@@ -1,0 +1,14 @@
+{
+ "note": "A real generateGift answer captured 2026-12-17 for a throwaway, never-funded test wallet (testSeed is its key). Used by ccgift.test.ts.",
+ "testSeed": "755f5ec6c0f24febc81d9357145d7f724e1138757208ef56a84a6133efb2c21b",
+ "sender": "GCk9waJS6YHY9NakAwZizXYgpEb7tYwMnfvgcWw7D4Sn",
+ "receiver": "FsTE2oRa4rGtf3q2gZfwVwUPYL5hTygGcp8EpSipvHmV",
+ "answer": {
+  "giftId": 42469,
+  "memo": "cc-42d6c3dc-6cb6-4b4d-b8a7-72cfb9fb953d",
+  "transaction": "AgfpxYYPGDrgqt3C+Lc/fSibdkJUvryazaAs+Ybgj4CR6qJLlSe+C7qgjIpzVls69oPJQseeaB+wFo9o+keUXQ8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgEECOd71hNwnx/P2MtkMWPpufVol1UMbaqjUg49GQh2vvz+4eF8wyRUah6dKWOMnkLjV4ipAXlK56J10nxQs0yHUwMCLpiZModjKp6gw/yE2tmwQH+MyU08TNaPLwPbECJnK7RlmLExWVGoedg0hIcp1OXnzRLoyQAas9eXDuhNa6QPAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAADG+nrzvtutOj1l82qryXQxsbvkwtL24OR8pgIDRS9dYQVKU1qZKSEGTSTocWDaOHx8NbXdvJK7geQfqEBBBUSNBt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkIXbKXSlCr+M0uTtkXl2kDX9Ix3cDfaMECA+5IzclKNgQEAAUCYOoAAAYALGNjLTQyZDZjM2RjLTZjYjYtNGI0ZC1iOGE3LTcyY2ZiOWZiOTUzZDpnaWZ0BwUCBQMBAQoMgPD6AgAAAAAGBAAJAxAnAAAAAAAA",
+  "totalCost": 50,
+  "count": 2,
+  "packType": "pokemon_25"
+ }
+}

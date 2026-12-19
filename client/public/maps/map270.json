@@ -1,0 +1,267 @@
+{
+  "number": 270,
+  "name": "Blackthorn City Gym",
+  "width": 25,
+  "height": 46,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Johto",
+  "battleBg": "purple",
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 12,
+      "y": 43,
+      "targetMap": "Blackthorn City",
+      "tarX": 29,
+      "tarY": 29,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 33,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 26,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 34,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 3,
+      "tarY": 34,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 34,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 21,
+      "tarY": 34,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 34,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 34,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 27,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 34,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 34,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 34,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 26,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 3,
+      "tarY": 26,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 26,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 11,
+      "tarY": 26,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 17,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 3,
+      "tarY": 10,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 17,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 4,
+      "tarY": 10,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 11,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 3,
+      "tarY": 18,
+      "conditions": []
+    }, {
+      "x": 4,
+      "y": 11,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 4,
+      "tarY": 18,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 24,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 20,
+      "tarY": 18,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 24,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 21,
+      "tarY": 18,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 17,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 13,
+      "tarY": 10,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 17,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 14,
+      "tarY": 11,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 11,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 20,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 11,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 21,
+      "tarY": 25,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 9,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 5,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 5,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 39,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 5,
+      "targetMap": "Blackthorn City Gym",
+      "tarX": 12,
+      "tarY": 39,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 3,
+      "y": 31,
+      "direction": "down",
+      "npcType": "Hoenn Male 2",
+      "isTrainer": true,
+      "name": "Nathan",
+      "dialogue": [ "Welcome to the heat, boy!" ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 30,
+      "direction": "down",
+      "npcType": "Lass",
+      "isTrainer": true,
+      "name": "Xenovia",
+      "dialogue": [ "Wanna buy my boredom?" ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 26,
+      "direction": "left",
+      "npcType": "Hoenn Male 1",
+      "isTrainer": true,
+      "name": "Ray",
+      "dialogue": [ "Pokemon are nothing but tools of war!!" ],
+      "number": 5,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 3,
+      "y": 22,
+      "direction": "down",
+      "npcType": "Rocker",
+      "isTrainer": true,
+      "name": "Drake",
+      "dialogue": [ "The gym leader broke my microphone...", "She said I was too loud.." ],
+      "number": 3,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 18,
+      "y": 16,
+      "direction": "down",
+      "npcType": "Hoenn Male 3",
+      "isTrainer": true,
+      "name": "Wilson",
+      "dialogue": [ "Don't trip, or you could get cooked in the lava!" ],
+      "number": 4,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 4,
+      "direction": "down",
+      "npcType": "Female 3",
+      "isTrainer": true,
+      "name": "Clair",
+      "dialogue": [ "I am Clair.", "The world’s best Dragon-type master.", "I can hold my own even against the Johto Elite Four.", "Do you still want to take me on?", "Fine... Let’s do this!", "As a Gym Leader I will use my full power against my opponent!" ],
+      "number": 2,
+      "isGymLeader": true,
+      "defeatDialogue": [ "I don’t believe it.. there must be some kind of mistake.", "I won’t concede this.", "I might have lost, but you’'re still not read for the Pokemon League." ],
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

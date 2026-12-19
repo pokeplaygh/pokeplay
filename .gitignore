@@ -1,0 +1,104 @@
+# --- deps & build output ---
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# --- local/: things that exist only on this PC (old screenshots, logs, the Map Maker's
+#     automatic backups). Never deployed (deploy.sh syncs client/server/shared only).
+local/
+
+# --- logs & scratch ---
+*.log
+*.out
+.DS_Store
+
+# --- root-level dev screenshots (not part of the app) ---
+/*.png
+
+# --- player data (also outside the deploy tree on prod; never commit) ---
+# Anywhere in the tree: a root saves.db from a dev run was tracked once (empty, but never again).
+saves.json*
+**/saves.json*
+saves.db*
+**/saves.db*
+saves.recovered.json
+**/saves.recovered.json
+saves-backups/
+**/saves-backups/
+leaderboard.json
+**/leaderboard.json
+# the weekly boards' snapshot (server weekly.ts)
+weekly.json*
+**/weekly.json*
+
+# --- large binary game assets (rarely change, already on prod; keep git light & code-focused) ---
+# Tracked exception: client/public/data (small JSON the server reads) stays in git.
+client/public/pokemon/
+client/public/chars/
+client/public/ui/
+# Tracked exception: map151 is the ONLY hand-authored map (the Event Sailor NPC —
+# the mainland door to the seasonal isles). Every other map is regenerable from the
+# original CDN; this one is not, so it must live in git or it exists only on prod.
+# NOTE the trailing /* — git cannot re-include a file whose parent DIRECTORY is excluded.
+client/public/maps/*
+!client/public/maps/map151.json
+# Frostbite Maze (988) + Frostbite Cave (989): the cave's seven tunnel exits back to the Maze were
+# added by hand (2026-12-10); the original's data has only its two other exits.
+!client/public/maps/map988.json
+!client/public/maps/map989.json
+client/public/fx/
+client/public/items/
+client/public/music/
+client/public/sfx/
+client/public/audio/
+client/public/textures/
+client/public/tiles/
+
+# --- SECRETS: never commit. API keys, RPC URLs, wallet keys. ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# --- the key session tokens are signed with ---
+**/session-secret
+# $PLAY (server playtoken.ts): the burn wallet's private key, and its records. The key lives ONLY
+# in the server's data dir; these keep a stray copy out of git (and so out of every GitHub mirror).
+*.key
+**/*.key
+**/play-burn*
+**/play-token.json
+**/play-pending.json
+pokeplay-secrets/
+
+# --- Map Maker: painted map images and the automatic backups of every save (local work) ---
+maptex/
+
+# --- the server's own state when it runs without PP_DATA_DIR (a local dev run writes these beside
+#     itself): staff ranks, payments, logs, clans, the market. Player data: never commit (audit 2026-12-17).
+**/staff.json
+**/sponsors.json
+**/devlog.json
+**/modlog.json
+**/play-purchases.json*
+**/clans.json
+**/clanwar.json
+**/market.json
+**/pvp-state.json
+**/world.json
+**/worldboss.json
+**/forcedwild.json
+**/creditshop.json
+**/eventcfg.json
+**/cc-pulls.jsonl
+**/cc-gifts.jsonl
+**/card-trades.json
+**/card-trades.json.tmp
+**/activity.db*
+**/*.sqlite
+**/*.sqlite-*
+**/play-escrow.json*
+**/card-escrow.json*
+**/play-launch.json*
