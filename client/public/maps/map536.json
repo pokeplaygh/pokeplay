@@ -1,0 +1,43 @@
+{
+  "number": 536,
+  "name": "Mt Coronet 5F",
+  "width": 20,
+  "height": 10,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": false,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 3, 3, 3, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 3, 3, 1, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 1, 1, 1, 3, 3, 3, 0, 3, 1 ], [ 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1 ], [ 1, 1, 1, 1, 1, 1, 3, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Sinnoh",
+  "battleBg": "rock",
+  "isIndoors": false,
+  "isCave": true,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 0,
+      "y": 3,
+      "targetMap": "Mt Coronet Summit",
+      "tarX": 12,
+      "tarY": 6,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 5,
+      "targetMap": "Mt Coronet 6F",
+      "tarX": 9,
+      "tarY": 11,
+      "conditions": []
+    } ],
+  "npcs": [],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

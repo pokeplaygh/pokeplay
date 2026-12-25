@@ -1,0 +1,23 @@
+# Live health check: every 10 minutes GitHub checks play.pokeplay.fun from outside (deploy/health.sh).
+# If a player would notice something broken, the run fails and GitHub emails the account that owns the
+# repo (GitHub's default "failed workflow" notification). It runs only in the public repo
+# pokeplaygh/pokeplay, where Actions minutes are free; copies of this file elsewhere stay idle.
+# GitHub may start a scheduled run a few minutes late. Run it by hand: Actions → "Live health" → Run workflow.
+name: Live health
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.repository == 'pokeplaygh/pokeplay'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: deploy/health.sh
+          sparse-checkout-cone-mode: false
+      - run: bash deploy/health.sh https://play.pokeplay.fun
