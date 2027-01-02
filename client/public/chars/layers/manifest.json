@@ -1,0 +1,117 @@
+{
+"cell": {
+"w": 64,
+"h": 80,
+"cols": 14,
+"rows": 4,
+"frames": 56
+},
+"skinTones": [
+"White",
+"Black",
+"Brown",
+"Pale",
+"Tan",
+"Yellow"
+],
+"hair": {
+"Male": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18
+],
+"Female": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+20,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+"eyes": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"eyesWithColor": [
+1,
+2,
+3,
+5,
+6,
+7
+],
+"faces": [
+"Goatee1",
+"Goatee2",
+"Blush"
+],
+"shirts": {
+"Male": [
+"Male1_Shirt",
+"Male2_Shirt",
+"Male3_Shirt",
+"MaleTrainer_Shirt"
+],
+"Female": [
+"Female1_Shirt",
+"Female2_Shirt",
+"Female3_Shirt",
+"FemaleTrainer_Shirt"
+]
+},
+"pants": {
+"Male": [
+"Male1_Pants",
+"Male2_Pants",
+"Male3_Pants",
+"MaleTrainer_Pants"
+],
+"Female": [
+"Female1_Pants",
+"Female2_Pants",
+"Female3_Pants",
+"Female4_Pants",
+"FemaleTrainer_Pants"
+]
+}
+}

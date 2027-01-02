@@ -1,0 +1,106 @@
+{
+  "number": 67,
+  "name": "Safari Zone Entrance",
+  "width": 36,
+  "height": 20,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 17,
+      "y": 13,
+      "targetMap": "Fuchsia City",
+      "tarX": 32,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 17,
+      "y": 6,
+      "targetMap": "Safari Zone",
+      "tarX": 69,
+      "tarY": 2,
+      "conditions": [ {
+          "type": 13,
+          "isNot": false,
+          "param1": null
+        } ]
+    } ],
+  "npcs": [ {
+      "x": 15,
+      "y": 12,
+      "direction": "right",
+      "npcType": "",
+      "isTrainer": false,
+      "name": "",
+      "dialogue": [ "Your Safari Zone ticket expires in +Math.floor(_root.safariTime2/3600)+ hours. You can purchase another ticket and extend the time." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "safariZoneTicket",
+      "conditions": [ {
+          "type": 13,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 15,
+      "y": 12,
+      "direction": "right",
+      "npcType": "",
+      "isTrainer": false,
+      "name": "",
+      "dialogue": [ "You don’t have a Safari Zone ticket. You can purchase one here." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "safariZoneTicket",
+      "conditions": [ {
+          "type": 13,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 14,
+      "y": 12,
+      "direction": "right",
+      "npcType": "Safari Zone Guy",
+      "isTrainer": false,
+      "name": "Ticket Seller",
+      "dialogue": [ "" ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": "safariZoneTicket",
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [ {
+      "x": 17,
+      "y": 6,
+      "message": "You need a Safari Pass.",
+      "conditions": [ {
+          "type": 13,
+          "isNot": true,
+          "param1": null
+        } ]
+    } ],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

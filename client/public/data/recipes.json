@@ -1,0 +1,4056 @@
+[
+ {
+  "craftedItem": "Ancient Key",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Ancient Key (Loop Half)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Ancient Key (Tooth Half)",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Stardust",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Moon Stone",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ability Capsule",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Stardust",
+    "quantity": 1
+   },
+   {
+    "itemName": "Silk",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Gold Effort Brace",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Macho Brace",
+    "quantity": 1
+   },
+   {
+    "itemName": "Effort Brace",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Fire Stone (Enhanced)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Legendary Bait",
+    "quantity": 1
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "Water Stone (Enhanced)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Legendary Bait",
+    "quantity": 1
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "Thunder Stone (Enhanced)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Legendary Bait",
+    "quantity": 1
+   },
+   {
+    "itemName": "Thunder Stone",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "Soul Shard (Enhanced)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Legendary Bait",
+    "quantity": 1
+   },
+   {
+    "itemName": "Soul Shard",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "World Blessing",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Christmas Blessing",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "World Blessing",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Halloween Blessing",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "HP IV Deductor",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Deductor",
+    "quantity": 1
+   },
+   {
+    "itemName": "HP Up",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Attack IV Deductor",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Deductor",
+    "quantity": 1
+   },
+   {
+    "itemName": "Protein",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Defense IV Deductor",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Deductor",
+    "quantity": 1
+   },
+   {
+    "itemName": "Iron",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Special Attack IV Deductor",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Deductor",
+    "quantity": 1
+   },
+   {
+    "itemName": "Calcium",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Special Defense IV Deductor",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Deductor",
+    "quantity": 1
+   },
+   {
+    "itemName": "Zinc",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Speed IV Deductor",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Deductor",
+    "quantity": 1
+   },
+   {
+    "itemName": "Carbos",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Shiny Egg",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Lucky Egg",
+    "quantity": 1
+   },
+   {
+    "itemName": "Shiny Charm",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ever Share",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Exp Share",
+    "quantity": 1
+   },
+   {
+    "itemName": "Everstone",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "IV Powder",
+  "quantity": 3,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Reset",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "IV Powder",
+  "quantity": 3,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Reset (untradeable)",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "HP IV Reset",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Gem",
+    "quantity": 1
+   },
+   {
+    "itemName": "IV Powder",
+    "quantity": 1
+   },
+   {
+    "itemName": "HP Up",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Attack IV Reset",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Gem",
+    "quantity": 1
+   },
+   {
+    "itemName": "IV Powder",
+    "quantity": 1
+   },
+   {
+    "itemName": "Protein",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Defense IV Reset",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Gem",
+    "quantity": 1
+   },
+   {
+    "itemName": "IV Powder",
+    "quantity": 1
+   },
+   {
+    "itemName": "Iron",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Special Attack IV Reset",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Gem",
+    "quantity": 1
+   },
+   {
+    "itemName": "IV Powder",
+    "quantity": 1
+   },
+   {
+    "itemName": "Calcium",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Special Defense IV Reset",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Gem",
+    "quantity": 1
+   },
+   {
+    "itemName": "IV Powder",
+    "quantity": 1
+   },
+   {
+    "itemName": "Zinc",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Speed IV Reset",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "IV Gem",
+    "quantity": 1
+   },
+   {
+    "itemName": "IV Powder",
+    "quantity": 1
+   },
+   {
+    "itemName": "Carbos",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Endurance Potion (untradeable)",
+  "quantity": 1000,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 10
+   }
+  ]
+ },
+ {
+  "craftedItem": "Flawed Revive (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Revive",
+    "quantity": 200
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "Great Ball (untradeable)",
+  "quantity": 20,
+  "requiredIngredients": [
+   {
+    "itemName": "Poke Ball",
+    "quantity": 100
+   }
+  ]
+ },
+ {
+  "craftedItem": "Great Ball (untradeable)",
+  "quantity": 20,
+  "requiredIngredients": [
+   {
+    "itemName": "Poke Ball (untradeable)",
+    "quantity": 100
+   }
+  ]
+ },
+ {
+  "craftedItem": "Great Ball (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Poke Ball",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Great Ball (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Poke Ball (untradeable)",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Great Ball (untradeable)",
+  "quantity": 1000,
+  "requiredIngredients": [
+   {
+    "itemName": "Poke Ball",
+    "quantity": 5000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Great Ball (untradeable)",
+  "quantity": 1000,
+  "requiredIngredients": [
+   {
+    "itemName": "Poke Ball (untradeable)",
+    "quantity": 5000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Ball (untradeable)",
+  "quantity": 4,
+  "requiredIngredients": [
+   {
+    "itemName": "Great Ball",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Ball (untradeable)",
+  "quantity": 4,
+  "requiredIngredients": [
+   {
+    "itemName": "Great Ball (untradeable)",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Ball (untradeable)",
+  "quantity": 40,
+  "requiredIngredients": [
+   {
+    "itemName": "Great Ball",
+    "quantity": 200
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Ball (untradeable)",
+  "quantity": 40,
+  "requiredIngredients": [
+   {
+    "itemName": "Great Ball (untradeable)",
+    "quantity": 200
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Ball (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Great Ball",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Ball (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Great Ball (untradeable)",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Super Potion (untradeable)",
+  "quantity": 20,
+  "requiredIngredients": [
+   {
+    "itemName": "Potion",
+    "quantity": 100
+   }
+  ]
+ },
+ {
+  "craftedItem": "Super Potion (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Potion",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Super Potion (untradeable)",
+  "quantity": 1000,
+  "requiredIngredients": [
+   {
+    "itemName": "Potion",
+    "quantity": 5000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Hyper Potion (untradeable)",
+  "quantity": 4,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Hyper Potion (untradeable)",
+  "quantity": 40,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion",
+    "quantity": 200
+   }
+  ]
+ },
+ {
+  "craftedItem": "Hyper Potion (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Hyper Potion (untradeable)",
+  "quantity": 4,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion (untradeable)",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Hyper Potion (untradeable)",
+  "quantity": 40,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion (untradeable)",
+    "quantity": 200
+   }
+  ]
+ },
+ {
+  "craftedItem": "Hyper Potion (untradeable)",
+  "quantity": 200,
+  "requiredIngredients": [
+   {
+    "itemName": "Super Potion (untradeable)",
+    "quantity": 1000
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Repel (untradeable)",
+  "quantity": 10,
+  "requiredIngredients": [
+   {
+    "itemName": "Max Repel",
+    "quantity": 100
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Repel (untradeable)",
+  "quantity": 100,
+  "requiredIngredients": [
+   {
+    "itemName": "Max Repel",
+    "quantity": 1000
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 10
+   }
+  ]
+ },
+ {
+  "craftedItem": "Ultra Repel (untradeable)",
+  "quantity": 250,
+  "requiredIngredients": [
+   {
+    "itemName": "Max Repel",
+    "quantity": 2500
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 25
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Aggronite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite X",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite Y",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Scizorite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Lucarionite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Mawilite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiasite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Sceptilite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Altarianite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Metagrossite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Steelixite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Adamant Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Metal Coat",
+    "quantity": 3
+   },
+   {
+    "itemName": "Steel Wire",
+    "quantity": 10
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Salamencite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Blastoisinite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite X",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Gyaradosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiasite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Swampertite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Altarianite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Slowbronite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Lustrous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Salamencite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Gengarite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite X",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Banettite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiasite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Sceptilite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Altarianite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Salamencite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Griseous Fragment (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Reaper Cloth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Coronet Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Rocky Helmet",
+    "quantity": 2
+   },
+   {
+    "itemName": "Lagging Tail",
+    "quantity": 5
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Sablenite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Azure Flute (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Adamant Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Lustrous Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Griseous Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Halo",
+    "quantity": 1
+   },
+   {
+    "itemName": "Angel Wings",
+    "quantity": 1
+   },
+   {
+    "itemName": "Leaf Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "Exp Share",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Amnesia Potion (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Potion",
+    "quantity": 1
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 3
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Alakazite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Gardevoirite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Galladite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Mewtwonite X",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Mewtwonite Y",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Medichamite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiasite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Metagrossite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Legendary Map (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Old Sea Map",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "King's Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Razor Claw",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Slowbronite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Silver Feather (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Feather of Zapdos",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Articuno",
+    "quantity": 1
+   },
+   {
+    "itemName": "Feather of Moltres",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dawn Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Dusk Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Shiny Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Soothe Bell",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Rainbow Stone (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Fire Stone (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Water Stone (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Thunder Stone (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Amie Stone",
+    "quantity": 1
+   },
+   {
+    "itemName": "Moss Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Ice Rock",
+    "quantity": 5
+   },
+   {
+    "itemName": "Moon Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Blastoisinite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Swampertite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Slowbronite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Gyaradosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Houndoominite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Tyranitarite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Absolite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Aqua Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Surfboard",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Deep Sea Tooth",
+    "quantity": 3
+   },
+   {
+    "itemName": "Prism Scale",
+    "quantity": 3
+   },
+   {
+    "itemName": "Water Stone",
+    "quantity": 25
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Sablenite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Cameruptite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Blazikenite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite X",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite Y",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Houndoominite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Swampertite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Team Magma Totem (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Protector",
+    "quantity": 3
+   },
+   {
+    "itemName": "Razor Fang",
+    "quantity": 2
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 10
+   },
+   {
+    "itemName": "Sun Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Steelixite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Aerodactylite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite X",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Charizardite Y",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Pinsirite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiasite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Latiosite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Altarianite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Salamencite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Delta Orb (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Soul Shard (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Red Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Blue Orb",
+    "quantity": 1
+   },
+   {
+    "itemName": "Dragon Scale",
+    "quantity": 5
+   },
+   {
+    "itemName": "Muscle Band",
+    "quantity": 2
+   },
+   {
+    "itemName": "Wise Glasses",
+    "quantity": 2
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   },
+   {
+    "itemName": "Shiny Orb",
+    "quantity": 20
+   },
+   {
+    "itemName": "Sceptilite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "White Sphere (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Fire Stone (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Fire Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "Magmarizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Nest Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Repeat Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Fast Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Level Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Smoke Ball",
+    "quantity": 1
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   }
+  ]
+ },
+ {
+  "craftedItem": "Black Sphere (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Thunder Stone (Enhanced)",
+    "quantity": 1
+   },
+   {
+    "itemName": "Thunder Stone",
+    "quantity": 20
+   },
+   {
+    "itemName": "Electirizer",
+    "quantity": 3
+   },
+   {
+    "itemName": "Light Ball",
+    "quantity": 10
+   },
+   {
+    "itemName": "Lure Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Moon Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Dive Ball",
+    "quantity": 300
+   },
+   {
+    "itemName": "Smoke Ball",
+    "quantity": 1
+   },
+   {
+    "itemName": "EV Reset",
+    "quantity": 150
+   }
+  ]
+ },
+ {
+  "craftedItem": "World Blessing",
+  "quantity": 5,
+  "requiredIngredients": [
+   {
+    "itemName": "World Blessing (Enhanced)",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Steel Rod",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Steel Wire",
+    "quantity": 1
+   },
+   {
+    "itemName": "Metal Coat",
+    "quantity": 1
+   },
+   {
+    "itemName": "Super Rod",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Master Rod",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Master Ball",
+    "quantity": 1
+   },
+   {
+    "itemName": "Steel Rod",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Steel Pickaxe",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Steel Wire",
+    "quantity": 1
+   },
+   {
+    "itemName": "Metal Coat",
+    "quantity": 1
+   },
+   {
+    "itemName": "Super Pickaxe",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Master Pickaxe",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Master Ball",
+    "quantity": 1
+   },
+   {
+    "itemName": "Steel Pickaxe",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Aggronite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Scizorite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Lucarionite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Pinsirite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Mawilite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Metagrossite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Steelixite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Beedrillite",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "craftedItem": "Paleozoic Tracker (untradeable)",
+  "quantity": 1,
+  "requiredIngredients": [
+   {
+    "itemName": "Claw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Root Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Armor Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Skull Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Cover Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Plume Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Jaw Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Sail Shard",
+    "quantity": 100
+   },
+   {
+    "itemName": "Heracronite",
+    "quantity": 1
+   }
+  ]
+ }
+]

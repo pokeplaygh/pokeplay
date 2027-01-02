@@ -1,0 +1,7 @@
+# Player data — NEVER commit or deploy these. On prod they live OUTSIDE the
+# deploy tree (PP_DATA_DIR=/root/pokeplay-data); locally they're dev-only.
+saves.json
+saves.json.bak
+saves.recovered.json
+saves-backups/
+leaderboard.json

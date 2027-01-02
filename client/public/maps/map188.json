@@ -1,0 +1,108 @@
+{
+  "number": 188,
+  "name": "Clan Registration Center",
+  "width": 15,
+  "height": 10,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": false,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0 ], [ 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": null,
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 7,
+      "y": 9,
+      "targetMap": "Saffron City",
+      "tarX": 47,
+      "tarY": 21,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 4,
+      "y": 3,
+      "direction": "down",
+      "npcType": "Female 1",
+      "isTrainer": false,
+      "name": "Clan Assistant",
+      "dialogue": [ "You shouldn't be seeing this." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 3,
+      "direction": "down",
+      "npcType": "Female 2",
+      "isTrainer": false,
+      "name": "Clan Assistant",
+      "dialogue": [ "You shouldn't be seeing this." ],
+      "number": 1,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [ {
+      "x": 4,
+      "y": 4,
+      "messages": [ "Welcome to the Clan Registration Center.", "A clan is a group of like-minded players who can compete in a variety of competitions. Creating a clan costs $100,000." ],
+      "title": "Clan Assistant",
+      "customFunction": "npcClanCreate",
+      "conditions": [ {
+          "type": 7,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 10,
+      "y": 4,
+      "messages": [ "Welcome to the Clan Registration Center.", "A clan is a group of like-minded players who can compete in a variety of competitions. Creating a clan costs $100,000." ],
+      "title": "Clan Assistant",
+      "customFunction": "npcClanCreate",
+      "conditions": [ {
+          "type": 7,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 4,
+      "y": 4,
+      "messages": [ "Welcome to the Clan Registration Center.", "It looks like you're already in a clan. You'll have to leave your current clan if you wish to create one." ],
+      "title": "Clan Assistant",
+      "customFunction": null,
+      "conditions": [ {
+          "type": 7,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 10,
+      "y": 4,
+      "messages": [ "Welcome to the Clan Registration Center.", "It looks like you're already in a clan. You'll have to leave your current clan if you wish to create one." ],
+      "title": "Clan Assistant",
+      "customFunction": null,
+      "conditions": [ {
+          "type": 7,
+          "isNot": false,
+          "param1": null
+        } ]
+    } ],
+  "collisionOverrides": [],
+  "casinos": []
+}

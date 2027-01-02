@@ -1,0 +1,140 @@
+﻿[
+  {
+    "pokemonName": "Charmander",
+    "pokemonType": "Fire",
+    "generation": 1,
+    "moves": ["Crunch"]
+  },
+  {
+    "pokemonName": "Bulbasaur",
+    "pokemonType": "Grass",
+    "generation": 1,
+    "moves": ["Sludge"]
+  },
+  {
+    "pokemonName": "Squirtle",
+    "pokemonType": "Water",
+    "generation": 1,
+    "moves": ["Ice Punch"]
+  },
+  {
+    "pokemonName": "Cyndaquil",
+    "pokemonType": "Fire",
+    "generation": 2,
+    "moves": ["Extrasensory"]
+  },
+  {
+    "pokemonName": "Chikorita",
+    "pokemonType": "Grass",
+    "generation": 2,
+    "moves": ["Ancient Power"]
+  },
+  {
+    "pokemonName": "Totodile",
+    "pokemonType": "Water",
+    "generation": 2,
+    "moves": ["Brick Break"]
+  },
+  {
+    "pokemonName": "Treecko",
+    "pokemonType": "Grass",
+    "generation": 3,
+    "moves": ["Rock Slide"]
+  },
+  {
+    "pokemonName": "Torchic",
+    "pokemonType": "Fire",
+    "generation": 3,
+    "moves": ["Night Slash"]
+  },
+  {
+    "pokemonName": "Mudkip",
+    "pokemonType": "Water",
+    "generation": 3,
+    "moves": ["Avalanche"]
+  },
+  {
+    "pokemonName": "Turtwig",
+    "pokemonType": "Grass",
+    "generation": 4,
+    "moves": ["Seed Bomb"]
+  },
+  {
+    "pokemonName": "Chimchar",
+    "pokemonType": "Fire",
+    "generation": 4,
+    "moves": ["Thunder Punch"]
+  },
+  {
+    "pokemonName": "Piplup",
+    "pokemonType": "Water",
+    "generation": 4,
+    "moves": ["Signal Beam"]
+  },
+  {
+    "pokemonName": "Snivy",
+    "pokemonType": "Grass",
+    "generation": 5,
+    "moves": ["Aqua Tail"]
+  },
+  {
+    "pokemonName": "Tepig",
+    "pokemonType": "Fire",
+    "generation": 5,
+    "moves": ["Sucker Punch"]
+  },
+  {
+    "pokemonName": "Oshawott",
+    "pokemonType": "Water",
+    "generation": 5,
+    "moves": ["Air Slash"]
+  },
+  {
+    "pokemonName": "Chespin",
+    "pokemonType": "Grass",
+    "generation": 6,
+    "moves": ["Stomping Tantrum"]
+  },
+  {
+    "pokemonName": "Fennekin",
+    "pokemonType": "Fire",
+    "generation": 6,
+    "moves": ["Grass Knot"]
+  },
+  {
+    "pokemonName": "Froakie",
+    "pokemonType": "Water",
+    "generation": 6,
+    "moves": ["Icy Wind"]
+  },
+  {
+    "pokemonName": "Rowlet",
+    "pokemonType": "Grass",
+    "generation": 7,
+    "moves": ["Steel Wing"]
+  },
+  {
+    "pokemonName": "Litten",
+    "pokemonType": "Fire",
+    "generation": 7,
+    "moves": ["Leech Life"]
+  },
+  {
+    "pokemonName": "Popplio",
+    "pokemonType": "Water",
+    "generation": 7,
+    "moves": ["Acrobatics"]
+  },
+  {
+    "pokemonName": "Pikachu",
+    "pokemonType": "Electric",
+    "generation": 8,
+    "moves": ["Iron Tail"]
+  },
+  {
+    "pokemonName": "Eevee",
+    "pokemonType": "Normal",
+    "generation": 8,
+    "moves": ["Covet", "Iron Tail", "Sand Attack", "Tail Whip"]
+  }
+]

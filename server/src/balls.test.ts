@@ -1,0 +1,18 @@
+import { ballBonus } from "./balls.js";
+let pass = 0, fail = 0;
+const ok = (c: boolean, m: string) => { if (c) pass++; else { fail++; console.log("FAIL " + m); } };
+const c = (o: Partial<Parameters<typeof ballBonus>[1]> = {}) => ({ species: "rattata", foeLevel: 20, myLevel: 20, turn: 3, ...o });
+ok(ballBonus("Poke Ball", c()) === 1 && ballBonus("Great Ball", c()) === 1.5 && ballBonus("Ultra Ball", c()) === 2 && ballBonus("Master Ball", c()) === 255, "the plain balls");
+ok(ballBonus("Ultra Ball (untradeable)", c()) === 2, "an untradeable ball is the same ball");
+ok(ballBonus("Quick Ball", c({ turn: 1 })) === 5 && ballBonus("Quick Ball", c({ turn: 2 })) === 1, "Quick Ball: x5 on turn 1 only");
+ok(ballBonus("Net Ball", c({ species: "magikarp" })) === 3.5 && ballBonus("Net Ball", c({ species: "caterpie" })) === 3.5 && ballBonus("Net Ball", c()) === 1, "Net Ball: Water and Bug");
+ok(ballBonus("Fast Ball", c({ species: "jolteon" })) === 3.5 && ballBonus("Fast Ball", c({ species: "slowpoke" })) === 1, "Fast Ball: base Speed 100 or more");
+ok(ballBonus("Moon Ball", c({ species: "clefairy" })) === 4 && ballBonus("Moon Ball", c({ species: "munna" })) === 4 && ballBonus("Moon Ball", c()) === 1, "Moon Ball: Moon Stone lines");
+ok(ballBonus("Halloween Ball", c({ species: "gastly" })) === 5 && ballBonus("Halloween Ball", c()) === 1, "Halloween Ball: Ghost and Dark");
+ok(ballBonus("Safari Ball", c({ map: "Kanto Safari Zone 2" })) === 3 && ballBonus("Safari Ball", c({ map: "Route 1" })) === 1, "Safari Ball: Safari maps");
+ok(ballBonus("Lure Ball", c({ fished: true })) === 3 && ballBonus("Lure Ball", c()) === 1, "Lure Ball: hooked Pokemon");
+ok(ballBonus("Level Ball", c({ myLevel: 80, foeLevel: 20 })) === 8 && ballBonus("Level Ball", c({ myLevel: 40, foeLevel: 20 })) === 4 && ballBonus("Level Ball", c({ myLevel: 21, foeLevel: 20 })) === 2 && ballBonus("Level Ball", c()) === 1, "Level Ball: by level ratio");
+ok(ballBonus("Nest Ball", c({ foeLevel: 1 })) === 4 && ballBonus("Nest Ball", c({ foeLevel: 21 })) === 2 && ballBonus("Nest Ball", c({ foeLevel: 30 })) === 1, "Nest Ball: below level 30");
+ok(ballBonus("Dive Ball", c({ species: "magikarp" })) === 1 && ballBonus("Repeat Ball", c()) === 1 && ballBonus("Light Ball", c()) === 1, "Dive, Repeat and non-balls add nothing");
+console.log(`\n${fail === 0 ? "\u2705 ALL PASS" : "\u274c FAILURES"} \u2014 ${pass} passed, ${fail} failed`);
+if (fail) process.exit(1);

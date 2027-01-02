@@ -1,0 +1,43 @@
+{
+  "number": 171,
+  "name": "SS Anne F3",
+  "width": 21,
+  "height": 7,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": false,
+  "collision1": [ [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": "grey",
+  "isIndoors": true,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": "\"SSAnne\"",
+  "diveMap": null,
+  "exits": [ {
+      "x": 18,
+      "y": 2,
+      "targetMap": "SS Anne F2",
+      "tarX": 2,
+      "tarY": 12,
+      "conditions": []
+    }, {
+      "x": 0,
+      "y": 4,
+      "targetMap": "SS Anne Deck",
+      "tarX": 21,
+      "tarY": 8,
+      "conditions": []
+    } ],
+  "npcs": [],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [],
+  "collisionOverrides": [],
+  "casinos": []
+}

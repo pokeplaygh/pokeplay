@@ -1,0 +1,288 @@
+{
+  "number": 82,
+  "name": "One Island",
+  "width": 35,
+  "height": 33,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 2, 10 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 10, 2 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 10 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 2, 2, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 10, 2, 2, 2, 2, 0, 0, 0, 2, 2, 2, 10, 2, 2, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1 ], [ 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 2, 2, 2, 10, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 10, 2, 2, 2, 2, 2, 2, 2, 2, 10, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2, 10, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0 ], [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1 ], [ 2, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 2, 2, 2 ], [ 2, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 2, 2, 2 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": null,
+  "isIndoors": false,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 8,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 10,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 11,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 12,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 13,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 14,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 13,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 15,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 14,
+      "y": 0,
+      "targetMap": "Hunty's Path",
+      "tarX": 16,
+      "tarY": 49,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 7,
+      "targetMap": "One Island Pokecenter",
+      "tarX": 19,
+      "tarY": 19,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 18,
+      "targetMap": "One Island House 1",
+      "tarX": 15,
+      "tarY": 14,
+      "conditions": []
+    }, {
+      "x": 29,
+      "y": 13,
+      "targetMap": "One Island House 2",
+      "tarX": 18,
+      "tarY": 14,
+      "conditions": []
+    }, {
+      "x": 6,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 4,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 7,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 4,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 8,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 5,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 9,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 7,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 7,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 11,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 8,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 8,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 20,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 18,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 21,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 18,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 22,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 18,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 23,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 21,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 24,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 21,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 25,
+      "y": 32,
+      "targetMap": "Treasure Beach",
+      "tarX": 21,
+      "tarY": 0,
+      "conditions": []
+    }, {
+      "x": 16,
+      "y": 27,
+      "targetMap": "One Island Ferry Station",
+      "tarX": 9,
+      "tarY": 3,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 17,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 141,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 18,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 142,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 19,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 143,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 20,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 144,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 21,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 145,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 22,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 146,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 23,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 147,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 24,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 148,
+      "conditions": []
+    }, {
+      "x": 34,
+      "y": 25,
+      "targetMap": "Kindle Road",
+      "tarX": 0,
+      "tarY": 149,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 16,
+      "y": 14,
+      "direction": "down",
+      "npcType": "Hiker 1",
+      "isTrainer": false,
+      "name": "Hiker Boris",
+      "dialogue": [ "I'm confused; I really am." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [],
+  "signs": [ {
+      "x": 18,
+      "y": 21,
+      "messages": [ "Welcome to One Island." ],
+      "title": "One Island",
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 24,
+      "y": 8,
+      "messages": [ "Get your Pokemon healed right here!" ],
+      "title": "One Island Pokecenter",
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "collisionOverrides": [],
+  "casinos": []
+}

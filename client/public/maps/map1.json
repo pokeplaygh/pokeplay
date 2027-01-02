@@ -1,0 +1,399 @@
+{
+  "number": 1,
+  "name": "Pallet Town",
+  "width": 52,
+  "height": 54,
+  "texCols": 1,
+  "texRows": 1,
+  "texUpper": true,
+  "collision1": [ [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 2, 2, 2, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 0, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 3, 3, 3, 3, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 3, 3, 3, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 0, 0, 3, 3, 3, 3, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 10, 10, 2, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 10, 2, 2, 2, 2, 2, 2, 2, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] ],
+  "collision2": null,
+  "region": "Kanto",
+  "battleBg": "grass",
+  "isIndoors": false,
+  "isCave": false,
+  "isUnderwater": false,
+  "darkLevel": -1,
+  "blueLevel": -1,
+  "lightMap": -1,
+  "music": null,
+  "diveMap": null,
+  "exits": [ {
+      "x": 24,
+      "y": 0,
+      "targetMap": "Route 1",
+      "tarX": 24,
+      "tarY": 83,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 25,
+      "y": 0,
+      "targetMap": "Route 1",
+      "tarX": 25,
+      "tarY": 83,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 26,
+      "y": 0,
+      "targetMap": "Route 1",
+      "tarX": 25,
+      "tarY": 83,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 27,
+      "y": 0,
+      "targetMap": "Route 1",
+      "tarX": 26,
+      "tarY": 83,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 28,
+      "y": 0,
+      "targetMap": "Route 1",
+      "tarX": 26,
+      "tarY": 83,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 19,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 19,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 20,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 20,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 21,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 21,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 22,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 22,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 23,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 23,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 24,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 24,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 25,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 25,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 26,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 26,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 27,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 27,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 28,
+      "y": 53,
+      "targetMap": "Route 21",
+      "tarX": 28,
+      "tarY": 0,
+      "conditions": [ {
+          "type": 1,
+          "isNot": false,
+          "param1": null
+        } ]
+    }, {
+      "x": 8,
+      "y": 20,
+      "targetMap": "Hero House F1",
+      "tarX": 16,
+      "tarY": 14,
+      "conditions": []
+    }, {
+      "x": 10,
+      "y": 33,
+      "targetMap": "Rival House",
+      "tarX": 16,
+      "tarY": 14,
+      "conditions": []
+    }, {
+      "x": 30,
+      "y": 22,
+      "targetMap": "Pallet House 1",
+      "tarX": 18,
+      "tarY": 14,
+      "conditions": []
+    }, {
+      "x": 33,
+      "y": 34,
+      "targetMap": "Professor Oak's Lab",
+      "tarX": 11,
+      "tarY": 15,
+      "conditions": []
+    } ],
+  "npcs": [ {
+      "x": 24,
+      "y": 22,
+      "direction": "down",
+      "npcType": "Male 2",
+      "isTrainer": false,
+      "name": "Youngster Henry",
+      "dialogue": [ "Go meet Professor Oak, if you haven't already! He just gave me this cute Pokemon." ],
+      "number": 0,
+      "isGymLeader": false,
+      "defeatDialogue": null,
+      "questId": -1,
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "shops": [],
+  "pcs": [],
+  "messages": [ {
+      "x": 24,
+      "y": 0,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 25,
+      "y": 0,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 26,
+      "y": 0,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 27,
+      "y": 0,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 28,
+      "y": 0,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 19,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 20,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 21,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 22,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 23,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 24,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 25,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 26,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 27,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    }, {
+      "x": 28,
+      "y": 53,
+      "message": "It’s dangerous outside of Pallet Town. You should find a pokemon before you venture out.",
+      "conditions": [ {
+          "type": 1,
+          "isNot": true,
+          "param1": null
+        } ]
+    } ],
+  "signs": [ {
+      "x": 10,
+      "y": 23,
+      "messages": [ "_root.username+'s residence." ],
+      "title": "Hero House",
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 31,
+      "y": 24,
+      "messages": [ "Anyone's welcome anytime." ],
+      "title": "Pallet House 1",
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 12,
+      "y": 34,
+      "messages": [ "Rival & Daisy's residence." ],
+      "title": "Rival House",
+      "customFunction": null,
+      "conditions": []
+    }, {
+      "x": 36,
+      "y": 39,
+      "messages": [ "Providing you with all the materials and information necessary to start your very own Pokemon journey!" ],
+      "title": "Professor Oak's Laboratory",
+      "customFunction": null,
+      "conditions": []
+    } ],
+  "collisionOverrides": [],
+  "casinos": []
+}

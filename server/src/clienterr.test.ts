@@ -1,0 +1,26 @@
+// Errors reported by players' pages (clienterr.ts). No network.
+import fs from "node:fs"; import os from "node:os"; import path from "node:path";
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), "pp-cerr-")); process.env.PP_DATA_DIR = dir;
+const E = await import("./clienterr.js");
+let pass = 0, fail = 0; const ok = (c: boolean, m: string) => { if (c) pass++; else { fail++; console.error("  ✗ " + m); } };
+const quiet = console.warn; const logs: string[] = []; console.warn = (...a: any[]) => { logs.push(a.join(" ")); };
+const W = "Exampw9vvLNJVUNcWV8J4QGxzjd2iiChECHMdZ9U111";
+const t = 1_800_000_000_000, r = (o: any = {}) => ({ msg: "x is undefined", stack: "TypeError\n at a (https://play.pokeplay.fun/assets/index-A.js:1:22)", ...o });
+ok(E.recordClientError(r(), "1.1.1.1", t) && E.recordClientError(r(), "1.1.1.1", t) && E.recordClientError(r(), "2.2.2.2", t), "reports are taken");
+let e = E.clientErrors()[0]; ok(E.clientErrors().length === 1 && e.count === 3 && e.people === 2, "the same error is kept once: three times, two people");
+ok(logs.length === 1, "told in the log once");
+E.recordClientError(r({ msg: `bad ${W} a.b@c.com https://x.y/z?token=abc#q\n[forged] line` }), "3.3.3.3", t);
+e = E.clientErrors().find((x) => x.msg.startsWith("bad"))!;
+ok(!!e && !/Exampw|c\.com|token|\n/.test(e.msg), "no wallet, email, link question or new line is kept: " + e?.msg);
+ok(!JSON.stringify(E.clientErrors()).includes("1.1.1.1"), "no connection address is kept");
+ok(!E.recordClientError({}, "4.4.4.4", t) && !E.recordClientError(null, "4.4.4.4", t) && !E.recordClientError({ msg: { a: 1 } }, "4.4.4.4", t) && !E.recordClientError([], "4", t), "nonsense is refused, not a crash");
+let n = 0; for (let i = 0; i < 50; i++) if (E.recordClientError(r({ msg: "m" + "abcdefghij"[i % 10] }), "5.5.5.5", t + 61_000)) n++;
+ok(n === 6, "one person can't flood it");
+n = 0; for (let i = 0; i < 500; i++) if (E.recordClientError(r({ msg: "q" + String.fromCharCode(97 + (i % 26)) + String.fromCharCode(97 + ((i / 26) | 0)) }), `9.9.${i >> 8}.${i & 255}`, t + 200_000)) n++;
+ok(n === 120, "nor can many");
+for (let k = 0; k < 4; k++) for (let i = 0; i < 120; i++) E.recordClientError(r({ msg: "z" + String.fromCharCode(97 + k) + String.fromCharCode(97 + (i % 26)) + String.fromCharCode(97 + ((i / 26) | 0)) }), `8.${k}.0.${i}`, t + 300_000 + k * 61_000);
+ok(E.clientErrors().length === 200, "the list stays at 200");
+ok(E.recordClientError(r({ msg: "y".repeat(50_000) }), "6.6.6.6", t + 900_000) && E.clientErrors()[0].msg.length <= 200, "long text is cut");
+E._saveClientErrors(); E._resetClientErrors(); ok(E.clientErrors().length === 200, "kept over a restart");
+console.warn = quiet; fs.rmSync(dir, { recursive: true, force: true });
+console.log(`\n${fail === 0 ? "✅ ALL PASS" : "❌ FAIL"} — ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
